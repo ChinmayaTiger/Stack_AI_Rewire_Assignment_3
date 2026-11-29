@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.1.1, pluggy-1.6.0 -- C:\Program Files\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Chinmaya\Stack_AI_Rewire_Assignment_3\starter-code
+plugins: anyio-4.14.0
+collecting ... collected 10 items
+
+tests/test_agent_governance.py::test_write_statement_is_refused PASSED   [ 10%]
+tests/test_agent_governance.py::test_sub_minimum_group_query_is_blocked PASSED [ 20%]
+tests/test_agent_governance.py::test_non_gold_table_is_blocked PASSED    [ 30%]
+tests/test_agent_governance.py::test_blocked_events_are_logged_with_reason PASSED [ 40%]
+tests/test_benchmark_regression.py::test_approved_optimization_does_not_worsen_wall_clock PASSED [ 50%]
+tests/test_grain_and_waterfall.py::test_grain_is_unique PASSED           [ 60%]
+tests/test_grain_and_waterfall.py::test_waterfall_reconciles PASSED      [ 70%]
+tests/test_reconciliation.py::test_gold_mrr_reconciles_to_silver PASSED  [ 80%]
+tests/test_skew_detection.py::test_g3_skew_is_flagged PASSED             [ 90%]
+tests/test_skew_detection.py::test_g1_baseline_is_not_flagged PASSED     [100%]
+
+============================= 10 passed in 16.19s =============================
+SUCCESS: The process with PID 15656 (child process of PID 24724) has been terminated.
+SUCCESS: The process with PID 24724 (child process of PID 17224) has been terminated.
+SUCCESS: The process with PID 17224 (child process of PID 17948) has been terminated.
+
