@@ -1,0 +1,1 @@
+Verified: changing partition_by in spec/transform_config.yaml updated PARTITION_BY in src/generated/gold_revenue_mart.py automatically via src/generator.py with zero manual code edits.

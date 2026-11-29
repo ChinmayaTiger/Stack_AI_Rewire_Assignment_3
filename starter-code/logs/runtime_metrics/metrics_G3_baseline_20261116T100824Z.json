@@ -1,0 +1,2282 @@
+{
+  "scenario": "G3",
+  "label": "baseline",
+  "timestamp_utc": "2026-11-16T10:08:24.727190+00:00",
+  "wall_clock_sec": 9.1359,
+  "peak_memory_mb": 66.45,
+  "total_shuffle_read_bytes": 144365,
+  "total_shuffle_write_bytes": 143657,
+  "total_memory_spilled_bytes": 0,
+  "total_disk_spilled_bytes": 0,
+  "partition_row_counts": [
+    11,
+    12,
+    12,
+    12,
+    11,
+    12,
+    12,
+    3000,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    11,
+    12,
+    12,
+    11,
+    12,
+    11,
+    12,
+    12,
+    12,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    11,
+    12,
+    12,
+    10,
+    12,
+    12
+  ],
+  "stages": [
+    {
+      "stage_id": 50,
+      "name": "parquet at <unknown>:0",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "179",
+          "duration_ms": 254,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "180",
+          "duration_ms": 272,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "176",
+          "duration_ms": 239,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "181",
+          "duration_ms": 268,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "177",
+          "duration_ms": 254,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "182",
+          "duration_ms": 289,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "183",
+          "duration_ms": 266,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "178",
+          "duration_ms": 254,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 239,
+        "median_ms": 260.0,
+        "p95_ms": 289,
+        "max_ms": 289,
+        "stddev_ms": 15.13,
+        "cv": 0.0582
+      }
+    },
+    {
+      "stage_id": 39,
+      "name": "count at <unknown>:0",
+      "num_tasks": 1,
+      "shuffle_read_bytes": 472,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "175",
+          "duration_ms": 81,
+          "records_read": 8,
+          "shuffle_read_bytes": 472,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 81,
+        "median_ms": 81.0,
+        "p95_ms": 81,
+        "max_ms": 81,
+        "stddev_ms": 0.0,
+        "cv": 0.0
+      }
+    },
+    {
+      "stage_id": 38,
+      "name": "count at <unknown>:0",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 472,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "170",
+          "duration_ms": 88,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "174",
+          "duration_ms": 40,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "169",
+          "duration_ms": 82,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "173",
+          "duration_ms": 42,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "172",
+          "duration_ms": 42,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "167",
+          "duration_ms": 62,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "171",
+          "duration_ms": 42,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "168",
+          "duration_ms": 75,
+          "records_read": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 40,
+        "median_ms": 52.0,
+        "p95_ms": 88,
+        "max_ms": 88,
+        "stddev_ms": 20.22,
+        "cv": 0.3889
+      }
+    },
+    {
+      "stage_id": 27,
+      "name": "count at <unknown>:0",
+      "num_tasks": 1,
+      "shuffle_read_bytes": 472,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "166",
+          "duration_ms": 65,
+          "records_read": 8,
+          "shuffle_read_bytes": 472,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 65,
+        "median_ms": 65.0,
+        "p95_ms": 65,
+        "max_ms": 65,
+        "stddev_ms": 0.0,
+        "cv": 0.0
+      }
+    },
+    {
+      "stage_id": 26,
+      "name": "count at <unknown>:0",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 26775,
+      "shuffle_write_bytes": 472,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "164",
+          "duration_ms": 185,
+          "records_read": 132,
+          "shuffle_read_bytes": 3604,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "160",
+          "duration_ms": 249,
+          "records_read": 134,
+          "shuffle_read_bytes": 3758,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "165",
+          "duration_ms": 162,
+          "records_read": 104,
+          "shuffle_read_bytes": 3158,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "161",
+          "duration_ms": 242,
+          "records_read": 100,
+          "shuffle_read_bytes": 2981,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "159",
+          "duration_ms": 263,
+          "records_read": 126,
+          "shuffle_read_bytes": 3248,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "162",
+          "duration_ms": 173,
+          "records_read": 120,
+          "shuffle_read_bytes": 3393,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "158",
+          "duration_ms": 251,
+          "records_read": 118,
+          "shuffle_read_bytes": 3190,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "163",
+          "duration_ms": 190,
+          "records_read": 124,
+          "shuffle_read_bytes": 3443,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 162,
+        "median_ms": 216.0,
+        "p95_ms": 263,
+        "max_ms": 263,
+        "stddev_ms": 40.67,
+        "cv": 0.1883
+      }
+    },
+    {
+      "stage_id": 25,
+      "name": "count at <unknown>:0",
+      "num_tasks": 16,
+      "shuffle_read_bytes": 27639,
+      "shuffle_write_bytes": 15911,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "142",
+          "duration_ms": 113,
+          "records_read": 55,
+          "shuffle_read_bytes": 1809,
+          "shuffle_write_bytes": 93,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "110",
+          "duration_ms": 180,
+          "records_read": 63,
+          "shuffle_read_bytes": 1754,
+          "shuffle_write_bytes": 1988,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "157",
+          "duration_ms": 91,
+          "records_read": 45,
+          "shuffle_read_bytes": 1687,
+          "shuffle_write_bytes": 93,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "132",
+          "duration_ms": 167,
+          "records_read": 48,
+          "shuffle_read_bytes": 1493,
+          "shuffle_write_bytes": 1659,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "133",
+          "duration_ms": 175,
+          "records_read": 68,
+          "shuffle_read_bytes": 1791,
+          "shuffle_write_bytes": 2107,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "156",
+          "duration_ms": 80,
+          "records_read": 61,
+          "shuffle_read_bytes": 1917,
+          "shuffle_write_bytes": 93,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "144",
+          "duration_ms": 109,
+          "records_read": 58,
+          "shuffle_read_bytes": 1810,
+          "shuffle_write_bytes": 186,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "113",
+          "duration_ms": 179,
+          "records_read": 71,
+          "shuffle_read_bytes": 1819,
+          "shuffle_write_bytes": 2071,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "155",
+          "duration_ms": 86,
+          "records_read": 56,
+          "shuffle_read_bytes": 1883,
+          "shuffle_write_bytes": 93,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "130",
+          "duration_ms": 192,
+          "records_read": 54,
+          "shuffle_read_bytes": 1603,
+          "shuffle_write_bytes": 1845,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "112",
+          "duration_ms": 155,
+          "records_read": 72,
+          "shuffle_read_bytes": 1825,
+          "shuffle_write_bytes": 2056,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "145",
+          "duration_ms": 115,
+          "records_read": 45,
+          "shuffle_read_bytes": 1637,
+          "shuffle_write_bytes": 186,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "143",
+          "duration_ms": 73,
+          "records_read": 56,
+          "shuffle_read_bytes": 1830,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "146",
+          "duration_ms": 83,
+          "records_read": 55,
+          "shuffle_read_bytes": 1823,
+          "shuffle_write_bytes": 101,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "131",
+          "duration_ms": 170,
+          "records_read": 50,
+          "shuffle_read_bytes": 1577,
+          "shuffle_write_bytes": 1757,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "111",
+          "duration_ms": 163,
+          "records_read": 44,
+          "shuffle_read_bytes": 1381,
+          "shuffle_write_bytes": 1583,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 73,
+        "median_ms": 135.0,
+        "p95_ms": 192,
+        "max_ms": 192,
+        "stddev_ms": 42.94,
+        "cv": 0.3181
+      }
+    },
+    {
+      "stage_id": 24,
+      "name": "count at <unknown>:0",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 9805,
+      "shuffle_write_bytes": 10864,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "153",
+          "duration_ms": 189,
+          "records_read": 72,
+          "shuffle_read_bytes": 1358,
+          "shuffle_write_bytes": 1603,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "152",
+          "duration_ms": 217,
+          "records_read": 96,
+          "shuffle_read_bytes": 1634,
+          "shuffle_write_bytes": 1787,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "147",
+          "duration_ms": 319,
+          "records_read": 60,
+          "shuffle_read_bytes": 1265,
+          "shuffle_write_bytes": 1375,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "148",
+          "duration_ms": 247,
+          "records_read": 24,
+          "shuffle_read_bytes": 752,
+          "shuffle_write_bytes": 824,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "149",
+          "duration_ms": 264,
+          "records_read": 24,
+          "shuffle_read_bytes": 782,
+          "shuffle_write_bytes": 857,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "150",
+          "duration_ms": 261,
+          "records_read": 96,
+          "shuffle_read_bytes": 1636,
+          "shuffle_write_bytes": 1847,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "154",
+          "duration_ms": 191,
+          "records_read": 71,
+          "shuffle_read_bytes": 1414,
+          "shuffle_write_bytes": 1503,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "151",
+          "duration_ms": 202,
+          "records_read": 36,
+          "shuffle_read_bytes": 964,
+          "shuffle_write_bytes": 1068,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 189,
+        "median_ms": 232.0,
+        "p95_ms": 319,
+        "max_ms": 319,
+        "stddev_ms": 44.99,
+        "cv": 0.1939
+      }
+    },
+    {
+      "stage_id": 23,
+      "name": "count at <unknown>:0",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 12931,
+      "shuffle_write_bytes": 9805,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "138",
+          "duration_ms": 196,
+          "records_read": 60,
+          "shuffle_read_bytes": 1612,
+          "shuffle_write_bytes": 1231,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "137",
+          "duration_ms": 183,
+          "records_read": 50,
+          "shuffle_read_bytes": 1410,
+          "shuffle_write_bytes": 1079,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "141",
+          "duration_ms": 212,
+          "records_read": 52,
+          "shuffle_read_bytes": 1533,
+          "shuffle_write_bytes": 1210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "134",
+          "duration_ms": 258,
+          "records_read": 59,
+          "shuffle_read_bytes": 1508,
+          "shuffle_write_bytes": 1208,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "140",
+          "duration_ms": 228,
+          "records_read": 66,
+          "shuffle_read_bytes": 1766,
+          "shuffle_write_bytes": 1294,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "135",
+          "duration_ms": 236,
+          "records_read": 63,
+          "shuffle_read_bytes": 1544,
+          "shuffle_write_bytes": 1186,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "139",
+          "duration_ms": 205,
+          "records_read": 62,
+          "shuffle_read_bytes": 1626,
+          "shuffle_write_bytes": 1260,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "136",
+          "duration_ms": 270,
+          "records_read": 67,
+          "shuffle_read_bytes": 1932,
+          "shuffle_write_bytes": 1337,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 183,
+        "median_ms": 220.0,
+        "p95_ms": 270,
+        "max_ms": 270,
+        "stddev_ms": 30.24,
+        "cv": 0.1374
+      }
+    },
+    {
+      "stage_id": 22,
+      "name": "count at <unknown>:0",
+      "num_tasks": 16,
+      "shuffle_read_bytes": 27639,
+      "shuffle_write_bytes": 12931,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "115",
+          "duration_ms": 201,
+          "records_read": 44,
+          "shuffle_read_bytes": 1381,
+          "shuffle_write_bytes": 1295,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "120",
+          "duration_ms": 172,
+          "records_read": 48,
+          "shuffle_read_bytes": 1493,
+          "shuffle_write_bytes": 1366,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "125",
+          "duration_ms": 108,
+          "records_read": 45,
+          "shuffle_read_bytes": 1637,
+          "shuffle_write_bytes": 194,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "121",
+          "duration_ms": 160,
+          "records_read": 68,
+          "shuffle_read_bytes": 1791,
+          "shuffle_write_bytes": 1659,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "116",
+          "duration_ms": 202,
+          "records_read": 72,
+          "shuffle_read_bytes": 1825,
+          "shuffle_write_bytes": 1645,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "117",
+          "duration_ms": 221,
+          "records_read": 71,
+          "shuffle_read_bytes": 1819,
+          "shuffle_write_bytes": 1644,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "124",
+          "duration_ms": 98,
+          "records_read": 58,
+          "shuffle_read_bytes": 1810,
+          "shuffle_write_bytes": 194,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "129",
+          "duration_ms": 123,
+          "records_read": 45,
+          "shuffle_read_bytes": 1687,
+          "shuffle_write_bytes": 97,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "128",
+          "duration_ms": 136,
+          "records_read": 61,
+          "shuffle_read_bytes": 1917,
+          "shuffle_write_bytes": 97,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "118",
+          "duration_ms": 224,
+          "records_read": 54,
+          "shuffle_read_bytes": 1603,
+          "shuffle_write_bytes": 1466,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "123",
+          "duration_ms": 117,
+          "records_read": 56,
+          "shuffle_read_bytes": 1830,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "127",
+          "duration_ms": 96,
+          "records_read": 56,
+          "shuffle_read_bytes": 1883,
+          "shuffle_write_bytes": 97,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "114",
+          "duration_ms": 223,
+          "records_read": 63,
+          "shuffle_read_bytes": 1754,
+          "shuffle_write_bytes": 1551,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "119",
+          "duration_ms": 201,
+          "records_read": 50,
+          "shuffle_read_bytes": 1577,
+          "shuffle_write_bytes": 1432,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "126",
+          "duration_ms": 107,
+          "records_read": 55,
+          "shuffle_read_bytes": 1823,
+          "shuffle_write_bytes": 97,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "122",
+          "duration_ms": 154,
+          "records_read": 55,
+          "shuffle_read_bytes": 1809,
+          "shuffle_write_bytes": 97,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 96,
+        "median_ms": 157.0,
+        "p95_ms": 224,
+        "max_ms": 224,
+        "stddev_ms": 47.83,
+        "cv": 0.3047
+      }
+    },
+    {
+      "stage_id": 21,
+      "name": "count at <unknown>:0",
+      "num_tasks": 6,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 13243,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "97",
+          "duration_ms": 158,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "109",
+          "duration_ms": 162,
+          "records_read": 574,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2153,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "96",
+          "duration_ms": 142,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "98",
+          "duration_ms": 126,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2187,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "108",
+          "duration_ms": 165,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2267,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "99",
+          "duration_ms": 149,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2216,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 126,
+        "median_ms": 153.5,
+        "p95_ms": 165,
+        "max_ms": 165,
+        "stddev_ms": 14.65,
+        "cv": 0.0954
+      }
+    },
+    {
+      "stage_id": 20,
+      "name": "count at <unknown>:0",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 12608,
+      "shuffle_write_bytes": 14396,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "101",
+          "duration_ms": 239,
+          "records_read": 38,
+          "shuffle_read_bytes": 1256,
+          "shuffle_write_bytes": 1479,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "106",
+          "duration_ms": 153,
+          "records_read": 44,
+          "shuffle_read_bytes": 1447,
+          "shuffle_write_bytes": 1596,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "102",
+          "duration_ms": 208,
+          "records_read": 65,
+          "shuffle_read_bytes": 1704,
+          "shuffle_write_bytes": 1976,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "105",
+          "duration_ms": 174,
+          "records_read": 48,
+          "shuffle_read_bytes": 1560,
+          "shuffle_write_bytes": 1719,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "103",
+          "duration_ms": 171,
+          "records_read": 64,
+          "shuffle_read_bytes": 1707,
+          "shuffle_write_bytes": 1975,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "104",
+          "duration_ms": 183,
+          "records_read": 50,
+          "shuffle_read_bytes": 1550,
+          "shuffle_write_bytes": 1765,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "107",
+          "duration_ms": 161,
+          "records_read": 63,
+          "shuffle_read_bytes": 1702,
+          "shuffle_write_bytes": 2004,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "100",
+          "duration_ms": 224,
+          "records_read": 59,
+          "shuffle_read_bytes": 1682,
+          "shuffle_write_bytes": 1882,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 153,
+        "median_ms": 178.5,
+        "p95_ms": 239,
+        "max_ms": 239,
+        "stddev_ms": 31.05,
+        "cv": 0.174
+      }
+    },
+    {
+      "stage_id": 19,
+      "name": "count at <unknown>:0",
+      "num_tasks": 6,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 12608,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "70",
+          "duration_ms": 164,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "73",
+          "duration_ms": 193,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2216,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "71",
+          "duration_ms": 178,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "95",
+          "duration_ms": 114,
+          "records_read": 287,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 1581,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "72",
+          "duration_ms": 187,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2187,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "94",
+          "duration_ms": 156,
+          "records_read": 575,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2204,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 114,
+        "median_ms": 171.0,
+        "p95_ms": 193,
+        "max_ms": 193,
+        "stddev_ms": 28.7,
+        "cv": 0.1679
+      }
+    },
+    {
+      "stage_id": 18,
+      "name": "count at <unknown>:0",
+      "num_tasks": 6,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 13243,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "93",
+          "duration_ms": 147,
+          "records_read": 574,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2153,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "92",
+          "duration_ms": 138,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2267,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "81",
+          "duration_ms": 147,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "80",
+          "duration_ms": 167,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "82",
+          "duration_ms": 124,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2187,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "83",
+          "duration_ms": 129,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2216,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 124,
+        "median_ms": 142.5,
+        "p95_ms": 167,
+        "max_ms": 167,
+        "stddev_ms": 15.39,
+        "cv": 0.108
+      }
+    },
+    {
+      "stage_id": 17,
+      "name": "count at <unknown>:0",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 12608,
+      "shuffle_write_bytes": 14396,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "88",
+          "duration_ms": 220,
+          "records_read": 50,
+          "shuffle_read_bytes": 1550,
+          "shuffle_write_bytes": 1765,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "84",
+          "duration_ms": 243,
+          "records_read": 59,
+          "shuffle_read_bytes": 1682,
+          "shuffle_write_bytes": 1882,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "89",
+          "duration_ms": 200,
+          "records_read": 48,
+          "shuffle_read_bytes": 1560,
+          "shuffle_write_bytes": 1719,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "85",
+          "duration_ms": 263,
+          "records_read": 38,
+          "shuffle_read_bytes": 1256,
+          "shuffle_write_bytes": 1479,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "86",
+          "duration_ms": 183,
+          "records_read": 65,
+          "shuffle_read_bytes": 1704,
+          "shuffle_write_bytes": 1976,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "91",
+          "duration_ms": 181,
+          "records_read": 63,
+          "shuffle_read_bytes": 1702,
+          "shuffle_write_bytes": 2004,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "87",
+          "duration_ms": 194,
+          "records_read": 64,
+          "shuffle_read_bytes": 1707,
+          "shuffle_write_bytes": 1975,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "90",
+          "duration_ms": 211,
+          "records_read": 44,
+          "shuffle_read_bytes": 1447,
+          "shuffle_write_bytes": 1596,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 181,
+        "median_ms": 205.5,
+        "p95_ms": 263,
+        "max_ms": 263,
+        "stddev_ms": 29.02,
+        "cv": 0.1412
+      }
+    },
+    {
+      "stage_id": 16,
+      "name": "count at <unknown>:0",
+      "num_tasks": 6,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 12608,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "78",
+          "duration_ms": 131,
+          "records_read": 575,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2204,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "74",
+          "duration_ms": 141,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "77",
+          "duration_ms": 132,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2216,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "76",
+          "duration_ms": 123,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2187,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "75",
+          "duration_ms": 127,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2210,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "79",
+          "duration_ms": 131,
+          "records_read": 287,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 1581,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 123,
+        "median_ms": 131.0,
+        "p95_ms": 141,
+        "max_ms": 141,
+        "stddev_ms": 6.01,
+        "cv": 0.0459
+      }
+    },
+    {
+      "stage_id": 15,
+      "name": "$anonfun$withThreadLocalCaptured$1 at <unknown>:0",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 6243,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "69",
+          "duration_ms": 39,
+          "records_read": 51,
+          "shuffle_read_bytes": 731,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "65",
+          "duration_ms": 95,
+          "records_read": 50,
+          "shuffle_read_bytes": 735,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "64",
+          "duration_ms": 95,
+          "records_read": 63,
+          "shuffle_read_bytes": 805,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "66",
+          "duration_ms": 33,
+          "records_read": 59,
+          "shuffle_read_bytes": 778,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "63",
+          "duration_ms": 95,
+          "records_read": 63,
+          "shuffle_read_bytes": 804,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "67",
+          "duration_ms": 39,
+          "records_read": 61,
+          "shuffle_read_bytes": 796,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "68",
+          "duration_ms": 39,
+          "records_read": 64,
+          "shuffle_read_bytes": 810,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "62",
+          "duration_ms": 95,
+          "records_read": 59,
+          "shuffle_read_bytes": 784,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 33,
+        "median_ms": 67.0,
+        "p95_ms": 95,
+        "max_ms": 95,
+        "stddev_ms": 30.8,
+        "cv": 0.4597
+      }
+    },
+    {
+      "stage_id": 14,
+      "name": "$anonfun$withThreadLocalCaptured$1 at <unknown>:0",
+      "num_tasks": 6,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 6243,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "56",
+          "duration_ms": 161,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 1050,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "57",
+          "duration_ms": 161,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 1058,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "61",
+          "duration_ms": 91,
+          "records_read": 574,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 1027,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "60",
+          "duration_ms": 98,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 1040,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "59",
+          "duration_ms": 136,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 1032,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "58",
+          "duration_ms": 173,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 1036,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 91,
+        "median_ms": 148.5,
+        "p95_ms": 173,
+        "max_ms": 173,
+        "stddev_ms": 34.89,
+        "cv": 0.2349
+      }
+    },
+    {
+      "stage_id": 13,
+      "name": "$anonfun$withThreadLocalCaptured$1 at <unknown>:0",
+      "num_tasks": 1,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "55",
+          "duration_ms": 28,
+          "records_read": 4,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 28,
+        "median_ms": 28.0,
+        "p95_ms": 28,
+        "max_ms": 28,
+        "stddev_ms": 0.0,
+        "cv": 0.0
+      }
+    },
+    {
+      "stage_id": 12,
+      "name": "$anonfun$withThreadLocalCaptured$1 at <unknown>:0",
+      "num_tasks": 1,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "54",
+          "duration_ms": 30,
+          "records_read": 120,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 30,
+        "median_ms": 30.0,
+        "p95_ms": 30,
+        "max_ms": 30,
+        "stddev_ms": 0.0,
+        "cv": 0.0
+      }
+    },
+    {
+      "stage_id": 11,
+      "name": "collect at D:\\Chinmaya\\Stack_AI_Rewire_Assignment_3\\starter-code\\src\\generated\\gold_revenue_mart.py:47",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 708,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "52",
+          "duration_ms": 42,
+          "records_read": 2,
+          "shuffle_read_bytes": 118,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "46",
+          "duration_ms": 50,
+          "records_read": 2,
+          "shuffle_read_bytes": 118,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "53",
+          "duration_ms": 23,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "49",
+          "duration_ms": 41,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "48",
+          "duration_ms": 58,
+          "records_read": 2,
+          "shuffle_read_bytes": 118,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "50",
+          "duration_ms": 39,
+          "records_read": 2,
+          "shuffle_read_bytes": 118,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "51",
+          "duration_ms": 33,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "47",
+          "duration_ms": 41,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 23,
+        "median_ms": 41.0,
+        "p95_ms": 58,
+        "max_ms": 58,
+        "stddev_ms": 10.44,
+        "cv": 0.2546
+      }
+    },
+    {
+      "stage_id": 10,
+      "name": "collect at D:\\Chinmaya\\Stack_AI_Rewire_Assignment_3\\starter-code\\src\\generated\\gold_revenue_mart.py:47",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 708,
+      "shuffle_write_bytes": 708,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "42",
+          "duration_ms": 71,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "38",
+          "duration_ms": 110,
+          "records_read": 4,
+          "shuffle_read_bytes": 236,
+          "shuffle_write_bytes": 236,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "41",
+          "duration_ms": 88,
+          "records_read": 2,
+          "shuffle_read_bytes": 118,
+          "shuffle_write_bytes": 118,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "45",
+          "duration_ms": 22,
+          "records_read": 0,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "44",
+          "duration_ms": 132,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "39",
+          "duration_ms": 75,
+          "records_read": 2,
+          "shuffle_read_bytes": 118,
+          "shuffle_write_bytes": 118,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "43",
+          "duration_ms": 64,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "40",
+          "duration_ms": 48,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 22,
+        "median_ms": 73.0,
+        "p95_ms": 132,
+        "max_ms": 132,
+        "stddev_ms": 34.45,
+        "cv": 0.4719
+      }
+    },
+    {
+      "stage_id": 8,
+      "name": "collect at D:\\Chinmaya\\Stack_AI_Rewire_Assignment_3\\starter-code\\src\\generated\\gold_revenue_mart.py:47",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 708,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "37",
+          "duration_ms": 5,
+          "records_read": 0,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "33",
+          "duration_ms": 49,
+          "records_read": 2,
+          "shuffle_read_bytes": 118,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "32",
+          "duration_ms": 43,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "34",
+          "duration_ms": 8,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "35",
+          "duration_ms": 15,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "31",
+          "duration_ms": 51,
+          "records_read": 2,
+          "shuffle_read_bytes": 118,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "36",
+          "duration_ms": 5,
+          "records_read": 1,
+          "shuffle_read_bytes": 59,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "30",
+          "duration_ms": 56,
+          "records_read": 4,
+          "shuffle_read_bytes": 236,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 5,
+        "median_ms": 29.0,
+        "p95_ms": 56,
+        "max_ms": 56,
+        "stddev_ms": 22.67,
+        "cv": 0.7818
+      }
+    },
+    {
+      "stage_id": 7,
+      "name": "collect at D:\\Chinmaya\\Stack_AI_Rewire_Assignment_3\\starter-code\\src\\generated\\gold_revenue_mart.py:47",
+      "num_tasks": 6,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 708,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "24",
+          "duration_ms": 132,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 118,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "25",
+          "duration_ms": 132,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 118,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "29",
+          "duration_ms": 48,
+          "records_read": 574,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 118,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "28",
+          "duration_ms": 52,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 118,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "27",
+          "duration_ms": 144,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 118,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "26",
+          "duration_ms": 126,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 118,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 48,
+        "median_ms": 129.0,
+        "p95_ms": 144,
+        "max_ms": 144,
+        "stddev_ms": 43.53,
+        "cv": 0.3375
+      }
+    },
+    {
+      "stage_id": 6,
+      "name": "collect at D:\\Chinmaya\\Stack_AI_Rewire_Assignment_3\\starter-code\\src\\run_pipeline.py:49",
+      "num_tasks": 8,
+      "shuffle_read_bytes": 4695,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "20",
+          "duration_ms": 63,
+          "records_read": 18,
+          "shuffle_read_bytes": 514,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "21",
+          "duration_ms": 59,
+          "records_read": 48,
+          "shuffle_read_bytes": 671,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "17",
+          "duration_ms": 127,
+          "records_read": 12,
+          "shuffle_read_bytes": 480,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "22",
+          "duration_ms": 57,
+          "records_read": 36,
+          "shuffle_read_bytes": 606,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "18",
+          "duration_ms": 127,
+          "records_read": 12,
+          "shuffle_read_bytes": 533,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "16",
+          "duration_ms": 127,
+          "records_read": 30,
+          "shuffle_read_bytes": 584,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "23",
+          "duration_ms": 57,
+          "records_read": 36,
+          "shuffle_read_bytes": 626,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "19",
+          "duration_ms": 121,
+          "records_read": 48,
+          "shuffle_read_bytes": 681,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 57,
+        "median_ms": 92.0,
+        "p95_ms": 127,
+        "max_ms": 127,
+        "stddev_ms": 35.65,
+        "cv": 0.3875
+      }
+    },
+    {
+      "stage_id": 5,
+      "name": "collect at D:\\Chinmaya\\Stack_AI_Rewire_Assignment_3\\starter-code\\src\\run_pipeline.py:49",
+      "num_tasks": 6,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 4695,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "10",
+          "duration_ms": 223,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 776,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "14",
+          "duration_ms": 122,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 783,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "13",
+          "duration_ms": 209,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 785,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "12",
+          "duration_ms": 219,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 784,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "11",
+          "duration_ms": 198,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 776,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "15",
+          "duration_ms": 120,
+          "records_read": 574,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 791,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 120,
+        "median_ms": 203.5,
+        "p95_ms": 223,
+        "max_ms": 223,
+        "stddev_ms": 47.91,
+        "cv": 0.2355
+      }
+    },
+    {
+      "stage_id": 4,
+      "name": "count at <unknown>:0",
+      "num_tasks": 1,
+      "shuffle_read_bytes": 354,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "9",
+          "duration_ms": 48,
+          "records_read": 6,
+          "shuffle_read_bytes": 354,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 48,
+        "median_ms": 48.0,
+        "p95_ms": 48,
+        "max_ms": 48,
+        "stddev_ms": 0.0,
+        "cv": 0.0
+      }
+    },
+    {
+      "stage_id": 3,
+      "name": "count at <unknown>:0",
+      "num_tasks": 6,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 354,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "5",
+          "duration_ms": 60,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "6",
+          "duration_ms": 45,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "7",
+          "duration_ms": 47,
+          "records_read": 576,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "3",
+          "duration_ms": 60,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "8",
+          "duration_ms": 39,
+          "records_read": 574,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        },
+        {
+          "task_id": "4",
+          "duration_ms": 53,
+          "records_read": 578,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 59,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 39,
+        "median_ms": 50.0,
+        "p95_ms": 60,
+        "max_ms": 60,
+        "stddev_ms": 8.5,
+        "cv": 0.17
+      }
+    },
+    {
+      "stage_id": 2,
+      "name": "parquet at <unknown>:0",
+      "num_tasks": 1,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "2",
+          "duration_ms": 0,
+          "records_read": 0,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 0,
+        "median_ms": 0.0,
+        "p95_ms": 0,
+        "max_ms": 0,
+        "stddev_ms": 0.0,
+        "cv": 0.0
+      }
+    },
+    {
+      "stage_id": 1,
+      "name": "parquet at <unknown>:0",
+      "num_tasks": 1,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "1",
+          "duration_ms": 20,
+          "records_read": 0,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 20,
+        "median_ms": 20.0,
+        "p95_ms": 20,
+        "max_ms": 20,
+        "stddev_ms": 0.0,
+        "cv": 0.0
+      }
+    },
+    {
+      "stage_id": 0,
+      "name": "parquet at <unknown>:0",
+      "num_tasks": 1,
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "memory_bytes_spilled": 0,
+      "disk_bytes_spilled": 0,
+      "tasks": [
+        {
+          "task_id": "0",
+          "duration_ms": 7,
+          "records_read": 0,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "memory_bytes_spilled": 0,
+          "disk_bytes_spilled": 0
+        }
+      ],
+      "duration_summary": {
+        "min_ms": 7,
+        "median_ms": 7.0,
+        "p95_ms": 7,
+        "max_ms": 7,
+        "stddev_ms": 0.0,
+        "cv": 0.0
+      }
+    }
+  ],
+  "execution_plan": "== Parsed Logical Plan ==\n'Project ['customer_id, 'plan_tier, 'billing_month, 'mrr, 'prior_mrr, 'new_mrr, 'expansion_mrr, 'contraction_mrr, 'churned_mrr, 'net_mrr_change]\n+- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, churned_mrr#3746, cast((((new_mrr#3719 + expansion_mrr#3727) - contraction_mrr#3736) - churned_mrr#3746) as decimal(12,2)) AS net_mrr_change#3757]\n   +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, cast(CASE WHEN (isnotnull(prior_mrr#3607) AND (isnull(mrr#3712) OR (mrr#3712 = cast(cast(0 as decimal(1,0)) as decimal(12,2))))) THEN prior_mrr#3607 ELSE cast(0.00 as decimal(12,2)) END as decimal(12,2)) AS churned_mrr#3746]\n      +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, new_mrr#3719, expansion_mrr#3727, cast(CASE WHEN ((isnotnull(prior_mrr#3607) AND (mrr#3712 > cast(cast(0 as decimal(1,0)) as decimal(12,2)))) AND (mrr#3712 < prior_mrr#3607)) THEN (prior_mrr#3607 - mrr#3712) ELSE cast(0.00 as decimal(13,2)) END as decimal(12,2)) AS contraction_mrr#3736]\n         +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, new_mrr#3719, cast(CASE WHEN (isnotnull(prior_mrr#3607) AND (mrr#3712 > prior_mrr#3607)) THEN (mrr#3712 - prior_mrr#3607) ELSE cast(0.00 as decimal(13,2)) END as decimal(12,2)) AS expansion_mrr#3727]\n            +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, cast(CASE WHEN (isnull(prior_mrr#3607) AND is_first_billing_month#3614) THEN mrr#3712 ELSE cast(0.00 as decimal(12,2)) END as decimal(12,2)) AS new_mrr#3719]\n               +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, cast(coalesce(mrr#3502, cast(0.00 as decimal(12,2))) as decimal(12,2)) AS mrr#3712, prior_mrr#3607, is_first_billing_month#3614]\n                  +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3502, prior_mrr#3607, is_first_billing_month#3614]\n                     +- Join LeftOuter, ((customer_id#3309 = customer_id#3626) AND (billing_month#3316 = billing_month#3633))\n                        :- Union false, false\n                        :  :- Aggregate [customer_id#3309, plan_tier#3311, billing_month#3316], [customer_id#3309, plan_tier#3311, billing_month#3316, cast(sum(amount_usd#3312) as decimal(12,2)) AS mrr#3502]\n                        :  :  +- Project [invoice_id#3308, customer_id#3309, plan_id#3310, plan_tier#3311, amount_usd#3312, scd2_valid_from#3313, scd2_valid_to#3314, scd2_is_current#3315, billing_month#3316, account_name#3327, email_masked#3328, signup_date#3329, country#3330, monthly_price_usd#3344, is_active#3345]\n                        :  :     +- Join LeftOuter, (plan_id#3310 = plan_id#3342)\n                        :  :        :- Project [invoice_id#3308, customer_id#3309, plan_id#3310, plan_tier#3311, amount_usd#3312, scd2_valid_from#3313, scd2_valid_to#3314, scd2_is_current#3315, billing_month#3316, account_name#3327, email_masked#3328, signup_date#3329, country#3330]\n                        :  :        :  +- Join LeftOuter, (customer_id#3309 = customer_id#3326)\n                        :  :        :     :- SubqueryAlias inv\n                        :  :        :     :  +- Relation [invoice_id#3308,customer_id#3309,plan_id#3310,plan_tier#3311,amount_usd#3312,scd2_valid_from#3313,scd2_valid_to#3314,scd2_is_current#3315,billing_month#3316] parquet\n                        :  :        :     +- Project [customer_id#3326, account_name#3327, email_masked#3328, signup_date#3329, country#3330]\n                        :  :        :        +- SubqueryAlias acct\n                        :  :        :           +- Relation [customer_id#3326,account_name#3327,email_masked#3328,signup_date#3329,country#3330,scd2_valid_from#3331,scd2_valid_to#3332,scd2_is_current#3333] parquet\n                        :  :        +- Project [plan_id#3342, monthly_price_usd#3344, is_active#3345]\n                        :  :           +- ResolvedHint (strategy=broadcast)\n                        :  :              +- SubqueryAlias plan\n                        :  :                 +- Relation [plan_id#3342,plan_tier#3343,monthly_price_usd#3344,is_active#3345,scd2_valid_from#3346,scd2_valid_to#3347,scd2_is_current#3348] parquet\n                        :  +- Project [customer_id#3568, plan_tier#3570, billing_month#3526, mrr#3562]\n                        :     +- Project [customer_id#3568, billing_month#3526, plan_tier#3570, cast(0.0 as decimal(12,2)) AS mrr#3562]\n                        :        +- Project [customer_id#3568, billing_month#3526, plan_tier#3570]\n                        :           +- Join LeftAnti, ((customer_id#3568 = customer_id#3533) AND (billing_month#3526 = billing_month#3540))\n                        :              :- Project [customer_id#3568, plan_tier#3570, next_month#3520 AS billing_month#3526]\n                        :              :  +- Filter isnotnull(next_month#3520)\n                        :              :     +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502, map(2023-01-01, 2023-02-01, 2023-02-01, 2023-03-01, 2023-03-01, 2023-04-01, 2023-04-01, 2023-05-01, 2023-05-01, 2023-06-01, 2023-06-01, 2023-07-01, 2023-07-01, 2023-08-01, 2023-08-01, 2023-09-01, 2023-09-01, 2023-10-01, 2023-10-01, 2023-11-01, 2023-11-01, 2023-12-01)[billing_month#3575] AS next_month#3520]\n                        :              :        +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502]\n                        :              :           +- Filter (_rn#3510 = 1)\n                        :              :              +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502, _rn#3510]\n                        :              :                 +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502, _rn#3510, _rn#3510]\n                        :              :                    +- Window [row_number() windowspecdefinition(customer_id#3568, billing_month#3575, mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#3510], [customer_id#3568, billing_month#3575], [mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST]\n                        :              :                       +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502]\n                        :              :                          +- Aggregate [customer_id#3568, plan_tier#3570, billing_month#3575], [customer_id#3568, plan_tier#3570, billing_month#3575, cast(sum(amount_usd#3571) as decimal(12,2)) AS mrr#3502]\n                        :              :                             +- Project [invoice_id#3567, customer_id#3568, plan_id#3569, plan_tier#3570, amount_usd#3571, scd2_valid_from#3572, scd2_valid_to#3573, scd2_is_current#3574, billing_month#3575, account_name#3577, email_masked#3578, signup_date#3579, country#3580, monthly_price_usd#3586, is_active#3587]\n                        :              :                                +- Join LeftOuter, (plan_id#3569 = plan_id#3584)\n                        :              :                                   :- Project [invoice_id#3567, customer_id#3568, plan_id#3569, plan_tier#3570, amount_usd#3571, scd2_valid_from#3572, scd2_valid_to#3573, scd2_is_current#3574, billing_month#3575, account_name#3577, email_masked#3578, signup_date#3579, country#3580]\n                        :              :                                   :  +- Join LeftOuter, (customer_id#3568 = customer_id#3576)\n                        :              :                                   :     :- SubqueryAlias inv\n                        :              :                                   :     :  +- Relation [invoice_id#3567,customer_id#3568,plan_id#3569,plan_tier#3570,amount_usd#3571,scd2_valid_from#3572,scd2_valid_to#3573,scd2_is_current#3574,billing_month#3575] parquet\n                        :              :                                   :     +- Project [customer_id#3576, account_name#3577, email_masked#3578, signup_date#3579, country#3580]\n                        :              :                                   :        +- SubqueryAlias acct\n                        :              :                                   :           +- Relation [customer_id#3576,account_name#3577,email_masked#3578,signup_date#3579,country#3580,scd2_valid_from#3581,scd2_valid_to#3582,scd2_is_current#3583] parquet\n                        :              :                                   +- Project [plan_id#3584, monthly_price_usd#3586, is_active#3587]\n                        :              :                                      +- ResolvedHint (strategy=broadcast)\n                        :              :                                         +- SubqueryAlias plan\n                        :              :                                            +- Relation [plan_id#3584,plan_tier#3585,monthly_price_usd#3586,is_active#3587,scd2_valid_from#3588,scd2_valid_to#3589,scd2_is_current#3590] parquet\n                        :              +- Deduplicate [customer_id#3533, billing_month#3540]\n                        :                 +- Project [customer_id#3533, billing_month#3540]\n                        :                    +- Aggregate [customer_id#3533, plan_tier#3535, billing_month#3540], [customer_id#3533, plan_tier#3535, billing_month#3540, cast(sum(amount_usd#3536) as decimal(12,2)) AS mrr#3502]\n                        :                       +- Project [invoice_id#3532, customer_id#3533, plan_id#3534, plan_tier#3535, amount_usd#3536, scd2_valid_from#3537, scd2_valid_to#3538, scd2_is_current#3539, billing_month#3540, account_name#3542, email_masked#3543, signup_date#3544, country#3545, monthly_price_usd#3551, is_active#3552]\n                        :                          +- Join LeftOuter, (plan_id#3534 = plan_id#3549)\n                        :                             :- Project [invoice_id#3532, customer_id#3533, plan_id#3534, plan_tier#3535, amount_usd#3536, scd2_valid_from#3537, scd2_valid_to#3538, scd2_is_current#3539, billing_month#3540, account_name#3542, email_masked#3543, signup_date#3544, country#3545]\n                        :                             :  +- Join LeftOuter, (customer_id#3533 = customer_id#3541)\n                        :                             :     :- SubqueryAlias inv\n                        :                             :     :  +- Relation [invoice_id#3532,customer_id#3533,plan_id#3534,plan_tier#3535,amount_usd#3536,scd2_valid_from#3537,scd2_valid_to#3538,scd2_is_current#3539,billing_month#3540] parquet\n                        :                             :     +- Project [customer_id#3541, account_name#3542, email_masked#3543, signup_date#3544, country#3545]\n                        :                             :        +- SubqueryAlias acct\n                        :                             :           +- Relation [customer_id#3541,account_name#3542,email_masked#3543,signup_date#3544,country#3545,scd2_valid_from#3546,scd2_valid_to#3547,scd2_is_current#3548] parquet\n                        :                             +- Project [plan_id#3549, monthly_price_usd#3551, is_active#3552]\n                        :                                +- ResolvedHint (strategy=broadcast)\n                        :                                   +- SubqueryAlias plan\n                        :                                      +- Relation [plan_id#3549,plan_tier#3550,monthly_price_usd#3551,is_active#3552,scd2_valid_from#3553,scd2_valid_to#3554,scd2_is_current#3555] parquet\n                        +- Project [customer_id#3626, billing_month#3633, prior_mrr#3607, is_first_billing_month#3614]\n                           +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, prior_mrr#3607, is_first_billing_month#3614]\n                              +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, prior_mrr#3607, _we0#3615, (_we0#3615 = 1) AS is_first_billing_month#3614]\n                                 +- Window [row_number() windowspecdefinition(customer_id#3626, billing_month#3633 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _we0#3615], [customer_id#3626], [billing_month#3633 ASC NULLS FIRST]\n                                    +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, prior_mrr#3607]\n                                       +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, prior_mrr#3607]\n                                          +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, _we0#3608, cast(_we0#3608 as decimal(12,2)) AS prior_mrr#3607]\n                                             +- Window [lag(_cust_mrr#3603, -1, null) windowspecdefinition(customer_id#3626, billing_month#3633 ASC NULLS FIRST, specifiedwindowframe(RowFrame, -1, -1)) AS _we0#3608], [customer_id#3626], [billing_month#3633 ASC NULLS FIRST]\n                                                +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603]\n                                                   +- Aggregate [customer_id#3626, billing_month#3633], [customer_id#3626, billing_month#3633, cast(sum(mrr#3502) as decimal(12,2)) AS _cust_mrr#3603]\n                                                      +- Union false, false\n                                                         :- Aggregate [customer_id#3626, plan_tier#3628, billing_month#3633], [customer_id#3626, plan_tier#3628, billing_month#3633, cast(sum(amount_usd#3629) as decimal(12,2)) AS mrr#3502]\n                                                         :  +- Project [invoice_id#3625, customer_id#3626, plan_id#3627, plan_tier#3628, amount_usd#3629, scd2_valid_from#3630, scd2_valid_to#3631, scd2_is_current#3632, billing_month#3633, account_name#3635, email_masked#3636, signup_date#3637, country#3638, monthly_price_usd#3644, is_active#3645]\n                                                         :     +- Join LeftOuter, (plan_id#3627 = plan_id#3642)\n                                                         :        :- Project [invoice_id#3625, customer_id#3626, plan_id#3627, plan_tier#3628, amount_usd#3629, scd2_valid_from#3630, scd2_valid_to#3631, scd2_is_current#3632, billing_month#3633, account_name#3635, email_masked#3636, signup_date#3637, country#3638]\n                                                         :        :  +- Join LeftOuter, (customer_id#3626 = customer_id#3634)\n                                                         :        :     :- SubqueryAlias inv\n                                                         :        :     :  +- Relation [invoice_id#3625,customer_id#3626,plan_id#3627,plan_tier#3628,amount_usd#3629,scd2_valid_from#3630,scd2_valid_to#3631,scd2_is_current#3632,billing_month#3633] parquet\n                                                         :        :     +- Project [customer_id#3634, account_name#3635, email_masked#3636, signup_date#3637, country#3638]\n                                                         :        :        +- SubqueryAlias acct\n                                                         :        :           +- Relation [customer_id#3634,account_name#3635,email_masked#3636,signup_date#3637,country#3638,scd2_valid_from#3639,scd2_valid_to#3640,scd2_is_current#3641] parquet\n                                                         :        +- Project [plan_id#3642, monthly_price_usd#3644, is_active#3645]\n                                                         :           +- ResolvedHint (strategy=broadcast)\n                                                         :              +- SubqueryAlias plan\n                                                         :                 +- Relation [plan_id#3642,plan_tier#3643,monthly_price_usd#3644,is_active#3645,scd2_valid_from#3646,scd2_valid_to#3647,scd2_is_current#3648] parquet\n                                                         +- Project [customer_id#3650, plan_tier#3652, billing_month#3526, mrr#3562]\n                                                            +- Project [customer_id#3650, billing_month#3526, plan_tier#3652, cast(0.0 as decimal(12,2)) AS mrr#3562]\n                                                               +- Project [customer_id#3650, billing_month#3526, plan_tier#3652]\n                                                                  +- Join LeftAnti, ((customer_id#3650 = customer_id#3674) AND (billing_month#3526 = billing_month#3681))\n                                                                     :- Project [customer_id#3650, plan_tier#3652, next_month#3520 AS billing_month#3526]\n                                                                     :  +- Filter isnotnull(next_month#3520)\n                                                                     :     +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502, map(2023-01-01, 2023-02-01, 2023-02-01, 2023-03-01, 2023-03-01, 2023-04-01, 2023-04-01, 2023-05-01, 2023-05-01, 2023-06-01, 2023-06-01, 2023-07-01, 2023-07-01, 2023-08-01, 2023-08-01, 2023-09-01, 2023-09-01, 2023-10-01, 2023-10-01, 2023-11-01, 2023-11-01, 2023-12-01)[billing_month#3657] AS next_month#3520]\n                                                                     :        +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502]\n                                                                     :           +- Filter (_rn#3510 = 1)\n                                                                     :              +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502, _rn#3510]\n                                                                     :                 +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502, _rn#3510, _rn#3510]\n                                                                     :                    +- Window [row_number() windowspecdefinition(customer_id#3650, billing_month#3657, mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#3510], [customer_id#3650, billing_month#3657], [mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST]\n                                                                     :                       +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502]\n                                                                     :                          +- Aggregate [customer_id#3650, plan_tier#3652, billing_month#3657], [customer_id#3650, plan_tier#3652, billing_month#3657, cast(sum(amount_usd#3653) as decimal(12,2)) AS mrr#3502]\n                                                                     :                             +- Project [invoice_id#3649, customer_id#3650, plan_id#3651, plan_tier#3652, amount_usd#3653, scd2_valid_from#3654, scd2_valid_to#3655, scd2_is_current#3656, billing_month#3657, account_name#3659, email_masked#3660, signup_date#3661, country#3662, monthly_price_usd#3668, is_active#3669]\n                                                                     :                                +- Join LeftOuter, (plan_id#3651 = plan_id#3666)\n                                                                     :                                   :- Project [invoice_id#3649, customer_id#3650, plan_id#3651, plan_tier#3652, amount_usd#3653, scd2_valid_from#3654, scd2_valid_to#3655, scd2_is_current#3656, billing_month#3657, account_name#3659, email_masked#3660, signup_date#3661, country#3662]\n                                                                     :                                   :  +- Join LeftOuter, (customer_id#3650 = customer_id#3658)\n                                                                     :                                   :     :- SubqueryAlias inv\n                                                                     :                                   :     :  +- Relation [invoice_id#3649,customer_id#3650,plan_id#3651,plan_tier#3652,amount_usd#3653,scd2_valid_from#3654,scd2_valid_to#3655,scd2_is_current#3656,billing_month#3657] parquet\n                                                                     :                                   :     +- Project [customer_id#3658, account_name#3659, email_masked#3660, signup_date#3661, country#3662]\n                                                                     :                                   :        +- SubqueryAlias acct\n                                                                     :                                   :           +- Relation [customer_id#3658,account_name#3659,email_masked#3660,signup_date#3661,country#3662,scd2_valid_from#3663,scd2_valid_to#3664,scd2_is_current#3665] parquet\n                                                                     :                                   +- Project [plan_id#3666, monthly_price_usd#3668, is_active#3669]\n                                                                     :                                      +- ResolvedHint (strategy=broadcast)\n                                                                     :                                         +- SubqueryAlias plan\n                                                                     :                                            +- Relation [plan_id#3666,plan_tier#3667,monthly_price_usd#3668,is_active#3669,scd2_valid_from#3670,scd2_valid_to#3671,scd2_is_current#3672] parquet\n                                                                     +- Deduplicate [customer_id#3674, billing_month#3681]\n                                                                        +- Project [customer_id#3674, billing_month#3681]\n                                                                           +- Aggregate [customer_id#3674, plan_tier#3676, billing_month#3681], [customer_id#3674, plan_tier#3676, billing_month#3681, cast(sum(amount_usd#3677) as decimal(12,2)) AS mrr#3502]\n                                                                              +- Project [invoice_id#3673, customer_id#3674, plan_id#3675, plan_tier#3676, amount_usd#3677, scd2_valid_from#3678, scd2_valid_to#3679, scd2_is_current#3680, billing_month#3681, account_name#3683, email_masked#3684, signup_date#3685, country#3686, monthly_price_usd#3692, is_active#3693]\n                                                                                 +- Join LeftOuter, (plan_id#3675 = plan_id#3690)\n                                                                                    :- Project [invoice_id#3673, customer_id#3674, plan_id#3675, plan_tier#3676, amount_usd#3677, scd2_valid_from#3678, scd2_valid_to#3679, scd2_is_current#3680, billing_month#3681, account_name#3683, email_masked#3684, signup_date#3685, country#3686]\n                                                                                    :  +- Join LeftOuter, (customer_id#3674 = customer_id#3682)\n                                                                                    :     :- SubqueryAlias inv\n                                                                                    :     :  +- Relation [invoice_id#3673,customer_id#3674,plan_id#3675,plan_tier#3676,amount_usd#3677,scd2_valid_from#3678,scd2_valid_to#3679,scd2_is_current#3680,billing_month#3681] parquet\n                                                                                    :     +- Project [customer_id#3682, account_name#3683, email_masked#3684, signup_date#3685, country#3686]\n                                                                                    :        +- SubqueryAlias acct\n                                                                                    :           +- Relation [customer_id#3682,account_name#3683,email_masked#3684,signup_date#3685,country#3686,scd2_valid_from#3687,scd2_valid_to#3688,scd2_is_current#3689] parquet\n                                                                                    +- Project [plan_id#3690, monthly_price_usd#3692, is_active#3693]\n                                                                                       +- ResolvedHint (strategy=broadcast)\n                                                                                          +- SubqueryAlias plan\n                                                                                             +- Relation [plan_id#3690,plan_tier#3691,monthly_price_usd#3692,is_active#3693,scd2_valid_from#3694,scd2_valid_to#3695,scd2_is_current#3696] parquet\n\n== Analyzed Logical Plan ==\ncustomer_id: string, plan_tier: string, billing_month: date, mrr: decimal(12,2), prior_mrr: decimal(12,2), new_mrr: decimal(12,2), expansion_mrr: decimal(12,2), contraction_mrr: decimal(12,2), churned_mrr: decimal(12,2), net_mrr_change: decimal(12,2)\nProject [customer_id#3309, plan_tier#3311, billing_month#3316, mrr#3712, prior_mrr#3607, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, churned_mrr#3746, net_mrr_change#3757]\n+- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, churned_mrr#3746, cast((((new_mrr#3719 + expansion_mrr#3727) - contraction_mrr#3736) - churned_mrr#3746) as decimal(12,2)) AS net_mrr_change#3757]\n   +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, cast(CASE WHEN (isnotnull(prior_mrr#3607) AND (isnull(mrr#3712) OR (mrr#3712 = cast(cast(0 as decimal(1,0)) as decimal(12,2))))) THEN prior_mrr#3607 ELSE cast(0.00 as decimal(12,2)) END as decimal(12,2)) AS churned_mrr#3746]\n      +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, new_mrr#3719, expansion_mrr#3727, cast(CASE WHEN ((isnotnull(prior_mrr#3607) AND (mrr#3712 > cast(cast(0 as decimal(1,0)) as decimal(12,2)))) AND (mrr#3712 < prior_mrr#3607)) THEN (prior_mrr#3607 - mrr#3712) ELSE cast(0.00 as decimal(13,2)) END as decimal(12,2)) AS contraction_mrr#3736]\n         +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, new_mrr#3719, cast(CASE WHEN (isnotnull(prior_mrr#3607) AND (mrr#3712 > prior_mrr#3607)) THEN (mrr#3712 - prior_mrr#3607) ELSE cast(0.00 as decimal(13,2)) END as decimal(12,2)) AS expansion_mrr#3727]\n            +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, is_first_billing_month#3614, cast(CASE WHEN (isnull(prior_mrr#3607) AND is_first_billing_month#3614) THEN mrr#3712 ELSE cast(0.00 as decimal(12,2)) END as decimal(12,2)) AS new_mrr#3719]\n               +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, cast(coalesce(mrr#3502, cast(0.00 as decimal(12,2))) as decimal(12,2)) AS mrr#3712, prior_mrr#3607, is_first_billing_month#3614]\n                  +- Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3502, prior_mrr#3607, is_first_billing_month#3614]\n                     +- Join LeftOuter, ((customer_id#3309 = customer_id#3626) AND (billing_month#3316 = billing_month#3633))\n                        :- Union false, false\n                        :  :- Aggregate [customer_id#3309, plan_tier#3311, billing_month#3316], [customer_id#3309, plan_tier#3311, billing_month#3316, cast(sum(amount_usd#3312) as decimal(12,2)) AS mrr#3502]\n                        :  :  +- Project [invoice_id#3308, customer_id#3309, plan_id#3310, plan_tier#3311, amount_usd#3312, scd2_valid_from#3313, scd2_valid_to#3314, scd2_is_current#3315, billing_month#3316, account_name#3327, email_masked#3328, signup_date#3329, country#3330, monthly_price_usd#3344, is_active#3345]\n                        :  :     +- Join LeftOuter, (plan_id#3310 = plan_id#3342)\n                        :  :        :- Project [invoice_id#3308, customer_id#3309, plan_id#3310, plan_tier#3311, amount_usd#3312, scd2_valid_from#3313, scd2_valid_to#3314, scd2_is_current#3315, billing_month#3316, account_name#3327, email_masked#3328, signup_date#3329, country#3330]\n                        :  :        :  +- Join LeftOuter, (customer_id#3309 = customer_id#3326)\n                        :  :        :     :- SubqueryAlias inv\n                        :  :        :     :  +- Relation [invoice_id#3308,customer_id#3309,plan_id#3310,plan_tier#3311,amount_usd#3312,scd2_valid_from#3313,scd2_valid_to#3314,scd2_is_current#3315,billing_month#3316] parquet\n                        :  :        :     +- Project [customer_id#3326, account_name#3327, email_masked#3328, signup_date#3329, country#3330]\n                        :  :        :        +- SubqueryAlias acct\n                        :  :        :           +- Relation [customer_id#3326,account_name#3327,email_masked#3328,signup_date#3329,country#3330,scd2_valid_from#3331,scd2_valid_to#3332,scd2_is_current#3333] parquet\n                        :  :        +- Project [plan_id#3342, monthly_price_usd#3344, is_active#3345]\n                        :  :           +- ResolvedHint (strategy=broadcast)\n                        :  :              +- SubqueryAlias plan\n                        :  :                 +- Relation [plan_id#3342,plan_tier#3343,monthly_price_usd#3344,is_active#3345,scd2_valid_from#3346,scd2_valid_to#3347,scd2_is_current#3348] parquet\n                        :  +- Project [customer_id#3568, plan_tier#3570, billing_month#3526, mrr#3562]\n                        :     +- Project [customer_id#3568, billing_month#3526, plan_tier#3570, cast(0.0 as decimal(12,2)) AS mrr#3562]\n                        :        +- Project [customer_id#3568, billing_month#3526, plan_tier#3570]\n                        :           +- Join LeftAnti, ((customer_id#3568 = customer_id#3533) AND (billing_month#3526 = billing_month#3540))\n                        :              :- Project [customer_id#3568, plan_tier#3570, next_month#3520 AS billing_month#3526]\n                        :              :  +- Filter isnotnull(next_month#3520)\n                        :              :     +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502, map(2023-01-01, 2023-02-01, 2023-02-01, 2023-03-01, 2023-03-01, 2023-04-01, 2023-04-01, 2023-05-01, 2023-05-01, 2023-06-01, 2023-06-01, 2023-07-01, 2023-07-01, 2023-08-01, 2023-08-01, 2023-09-01, 2023-09-01, 2023-10-01, 2023-10-01, 2023-11-01, 2023-11-01, 2023-12-01)[billing_month#3575] AS next_month#3520]\n                        :              :        +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502]\n                        :              :           +- Filter (_rn#3510 = 1)\n                        :              :              +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502, _rn#3510]\n                        :              :                 +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502, _rn#3510, _rn#3510]\n                        :              :                    +- Window [row_number() windowspecdefinition(customer_id#3568, billing_month#3575, mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#3510], [customer_id#3568, billing_month#3575], [mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST]\n                        :              :                       +- Project [customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502]\n                        :              :                          +- Aggregate [customer_id#3568, plan_tier#3570, billing_month#3575], [customer_id#3568, plan_tier#3570, billing_month#3575, cast(sum(amount_usd#3571) as decimal(12,2)) AS mrr#3502]\n                        :              :                             +- Project [invoice_id#3567, customer_id#3568, plan_id#3569, plan_tier#3570, amount_usd#3571, scd2_valid_from#3572, scd2_valid_to#3573, scd2_is_current#3574, billing_month#3575, account_name#3577, email_masked#3578, signup_date#3579, country#3580, monthly_price_usd#3586, is_active#3587]\n                        :              :                                +- Join LeftOuter, (plan_id#3569 = plan_id#3584)\n                        :              :                                   :- Project [invoice_id#3567, customer_id#3568, plan_id#3569, plan_tier#3570, amount_usd#3571, scd2_valid_from#3572, scd2_valid_to#3573, scd2_is_current#3574, billing_month#3575, account_name#3577, email_masked#3578, signup_date#3579, country#3580]\n                        :              :                                   :  +- Join LeftOuter, (customer_id#3568 = customer_id#3576)\n                        :              :                                   :     :- SubqueryAlias inv\n                        :              :                                   :     :  +- Relation [invoice_id#3567,customer_id#3568,plan_id#3569,plan_tier#3570,amount_usd#3571,scd2_valid_from#3572,scd2_valid_to#3573,scd2_is_current#3574,billing_month#3575] parquet\n                        :              :                                   :     +- Project [customer_id#3576, account_name#3577, email_masked#3578, signup_date#3579, country#3580]\n                        :              :                                   :        +- SubqueryAlias acct\n                        :              :                                   :           +- Relation [customer_id#3576,account_name#3577,email_masked#3578,signup_date#3579,country#3580,scd2_valid_from#3581,scd2_valid_to#3582,scd2_is_current#3583] parquet\n                        :              :                                   +- Project [plan_id#3584, monthly_price_usd#3586, is_active#3587]\n                        :              :                                      +- ResolvedHint (strategy=broadcast)\n                        :              :                                         +- SubqueryAlias plan\n                        :              :                                            +- Relation [plan_id#3584,plan_tier#3585,monthly_price_usd#3586,is_active#3587,scd2_valid_from#3588,scd2_valid_to#3589,scd2_is_current#3590] parquet\n                        :              +- Deduplicate [customer_id#3533, billing_month#3540]\n                        :                 +- Project [customer_id#3533, billing_month#3540]\n                        :                    +- Aggregate [customer_id#3533, plan_tier#3535, billing_month#3540], [customer_id#3533, plan_tier#3535, billing_month#3540, cast(sum(amount_usd#3536) as decimal(12,2)) AS mrr#3502]\n                        :                       +- Project [invoice_id#3532, customer_id#3533, plan_id#3534, plan_tier#3535, amount_usd#3536, scd2_valid_from#3537, scd2_valid_to#3538, scd2_is_current#3539, billing_month#3540, account_name#3542, email_masked#3543, signup_date#3544, country#3545, monthly_price_usd#3551, is_active#3552]\n                        :                          +- Join LeftOuter, (plan_id#3534 = plan_id#3549)\n                        :                             :- Project [invoice_id#3532, customer_id#3533, plan_id#3534, plan_tier#3535, amount_usd#3536, scd2_valid_from#3537, scd2_valid_to#3538, scd2_is_current#3539, billing_month#3540, account_name#3542, email_masked#3543, signup_date#3544, country#3545]\n                        :                             :  +- Join LeftOuter, (customer_id#3533 = customer_id#3541)\n                        :                             :     :- SubqueryAlias inv\n                        :                             :     :  +- Relation [invoice_id#3532,customer_id#3533,plan_id#3534,plan_tier#3535,amount_usd#3536,scd2_valid_from#3537,scd2_valid_to#3538,scd2_is_current#3539,billing_month#3540] parquet\n                        :                             :     +- Project [customer_id#3541, account_name#3542, email_masked#3543, signup_date#3544, country#3545]\n                        :                             :        +- SubqueryAlias acct\n                        :                             :           +- Relation [customer_id#3541,account_name#3542,email_masked#3543,signup_date#3544,country#3545,scd2_valid_from#3546,scd2_valid_to#3547,scd2_is_current#3548] parquet\n                        :                             +- Project [plan_id#3549, monthly_price_usd#3551, is_active#3552]\n                        :                                +- ResolvedHint (strategy=broadcast)\n                        :                                   +- SubqueryAlias plan\n                        :                                      +- Relation [plan_id#3549,plan_tier#3550,monthly_price_usd#3551,is_active#3552,scd2_valid_from#3553,scd2_valid_to#3554,scd2_is_current#3555] parquet\n                        +- Project [customer_id#3626, billing_month#3633, prior_mrr#3607, is_first_billing_month#3614]\n                           +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, prior_mrr#3607, is_first_billing_month#3614]\n                              +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, prior_mrr#3607, _we0#3615, (_we0#3615 = 1) AS is_first_billing_month#3614]\n                                 +- Window [row_number() windowspecdefinition(customer_id#3626, billing_month#3633 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _we0#3615], [customer_id#3626], [billing_month#3633 ASC NULLS FIRST]\n                                    +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, prior_mrr#3607]\n                                       +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, prior_mrr#3607]\n                                          +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603, _we0#3608, cast(_we0#3608 as decimal(12,2)) AS prior_mrr#3607]\n                                             +- Window [lag(_cust_mrr#3603, -1, null) windowspecdefinition(customer_id#3626, billing_month#3633 ASC NULLS FIRST, specifiedwindowframe(RowFrame, -1, -1)) AS _we0#3608], [customer_id#3626], [billing_month#3633 ASC NULLS FIRST]\n                                                +- Project [customer_id#3626, billing_month#3633, _cust_mrr#3603]\n                                                   +- Aggregate [customer_id#3626, billing_month#3633], [customer_id#3626, billing_month#3633, cast(sum(mrr#3502) as decimal(12,2)) AS _cust_mrr#3603]\n                                                      +- Union false, false\n                                                         :- Aggregate [customer_id#3626, plan_tier#3628, billing_month#3633], [customer_id#3626, plan_tier#3628, billing_month#3633, cast(sum(amount_usd#3629) as decimal(12,2)) AS mrr#3502]\n                                                         :  +- Project [invoice_id#3625, customer_id#3626, plan_id#3627, plan_tier#3628, amount_usd#3629, scd2_valid_from#3630, scd2_valid_to#3631, scd2_is_current#3632, billing_month#3633, account_name#3635, email_masked#3636, signup_date#3637, country#3638, monthly_price_usd#3644, is_active#3645]\n                                                         :     +- Join LeftOuter, (plan_id#3627 = plan_id#3642)\n                                                         :        :- Project [invoice_id#3625, customer_id#3626, plan_id#3627, plan_tier#3628, amount_usd#3629, scd2_valid_from#3630, scd2_valid_to#3631, scd2_is_current#3632, billing_month#3633, account_name#3635, email_masked#3636, signup_date#3637, country#3638]\n                                                         :        :  +- Join LeftOuter, (customer_id#3626 = customer_id#3634)\n                                                         :        :     :- SubqueryAlias inv\n                                                         :        :     :  +- Relation [invoice_id#3625,customer_id#3626,plan_id#3627,plan_tier#3628,amount_usd#3629,scd2_valid_from#3630,scd2_valid_to#3631,scd2_is_current#3632,billing_month#3633] parquet\n                                                         :        :     +- Project [customer_id#3634, account_name#3635, email_masked#3636, signup_date#3637, country#3638]\n                                                         :        :        +- SubqueryAlias acct\n                                                         :        :           +- Relation [customer_id#3634,account_name#3635,email_masked#3636,signup_date#3637,country#3638,scd2_valid_from#3639,scd2_valid_to#3640,scd2_is_current#3641] parquet\n                                                         :        +- Project [plan_id#3642, monthly_price_usd#3644, is_active#3645]\n                                                         :           +- ResolvedHint (strategy=broadcast)\n                                                         :              +- SubqueryAlias plan\n                                                         :                 +- Relation [plan_id#3642,plan_tier#3643,monthly_price_usd#3644,is_active#3645,scd2_valid_from#3646,scd2_valid_to#3647,scd2_is_current#3648] parquet\n                                                         +- Project [customer_id#3650, plan_tier#3652, billing_month#3526, mrr#3562]\n                                                            +- Project [customer_id#3650, billing_month#3526, plan_tier#3652, cast(0.0 as decimal(12,2)) AS mrr#3562]\n                                                               +- Project [customer_id#3650, billing_month#3526, plan_tier#3652]\n                                                                  +- Join LeftAnti, ((customer_id#3650 = customer_id#3674) AND (billing_month#3526 = billing_month#3681))\n                                                                     :- Project [customer_id#3650, plan_tier#3652, next_month#3520 AS billing_month#3526]\n                                                                     :  +- Filter isnotnull(next_month#3520)\n                                                                     :     +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502, map(2023-01-01, 2023-02-01, 2023-02-01, 2023-03-01, 2023-03-01, 2023-04-01, 2023-04-01, 2023-05-01, 2023-05-01, 2023-06-01, 2023-06-01, 2023-07-01, 2023-07-01, 2023-08-01, 2023-08-01, 2023-09-01, 2023-09-01, 2023-10-01, 2023-10-01, 2023-11-01, 2023-11-01, 2023-12-01)[billing_month#3657] AS next_month#3520]\n                                                                     :        +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502]\n                                                                     :           +- Filter (_rn#3510 = 1)\n                                                                     :              +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502, _rn#3510]\n                                                                     :                 +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502, _rn#3510, _rn#3510]\n                                                                     :                    +- Window [row_number() windowspecdefinition(customer_id#3650, billing_month#3657, mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#3510], [customer_id#3650, billing_month#3657], [mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST]\n                                                                     :                       +- Project [customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502]\n                                                                     :                          +- Aggregate [customer_id#3650, plan_tier#3652, billing_month#3657], [customer_id#3650, plan_tier#3652, billing_month#3657, cast(sum(amount_usd#3653) as decimal(12,2)) AS mrr#3502]\n                                                                     :                             +- Project [invoice_id#3649, customer_id#3650, plan_id#3651, plan_tier#3652, amount_usd#3653, scd2_valid_from#3654, scd2_valid_to#3655, scd2_is_current#3656, billing_month#3657, account_name#3659, email_masked#3660, signup_date#3661, country#3662, monthly_price_usd#3668, is_active#3669]\n                                                                     :                                +- Join LeftOuter, (plan_id#3651 = plan_id#3666)\n                                                                     :                                   :- Project [invoice_id#3649, customer_id#3650, plan_id#3651, plan_tier#3652, amount_usd#3653, scd2_valid_from#3654, scd2_valid_to#3655, scd2_is_current#3656, billing_month#3657, account_name#3659, email_masked#3660, signup_date#3661, country#3662]\n                                                                     :                                   :  +- Join LeftOuter, (customer_id#3650 = customer_id#3658)\n                                                                     :                                   :     :- SubqueryAlias inv\n                                                                     :                                   :     :  +- Relation [invoice_id#3649,customer_id#3650,plan_id#3651,plan_tier#3652,amount_usd#3653,scd2_valid_from#3654,scd2_valid_to#3655,scd2_is_current#3656,billing_month#3657] parquet\n                                                                     :                                   :     +- Project [customer_id#3658, account_name#3659, email_masked#3660, signup_date#3661, country#3662]\n                                                                     :                                   :        +- SubqueryAlias acct\n                                                                     :                                   :           +- Relation [customer_id#3658,account_name#3659,email_masked#3660,signup_date#3661,country#3662,scd2_valid_from#3663,scd2_valid_to#3664,scd2_is_current#3665] parquet\n                                                                     :                                   +- Project [plan_id#3666, monthly_price_usd#3668, is_active#3669]\n                                                                     :                                      +- ResolvedHint (strategy=broadcast)\n                                                                     :                                         +- SubqueryAlias plan\n                                                                     :                                            +- Relation [plan_id#3666,plan_tier#3667,monthly_price_usd#3668,is_active#3669,scd2_valid_from#3670,scd2_valid_to#3671,scd2_is_current#3672] parquet\n                                                                     +- Deduplicate [customer_id#3674, billing_month#3681]\n                                                                        +- Project [customer_id#3674, billing_month#3681]\n                                                                           +- Aggregate [customer_id#3674, plan_tier#3676, billing_month#3681], [customer_id#3674, plan_tier#3676, billing_month#3681, cast(sum(amount_usd#3677) as decimal(12,2)) AS mrr#3502]\n                                                                              +- Project [invoice_id#3673, customer_id#3674, plan_id#3675, plan_tier#3676, amount_usd#3677, scd2_valid_from#3678, scd2_valid_to#3679, scd2_is_current#3680, billing_month#3681, account_name#3683, email_masked#3684, signup_date#3685, country#3686, monthly_price_usd#3692, is_active#3693]\n                                                                                 +- Join LeftOuter, (plan_id#3675 = plan_id#3690)\n                                                                                    :- Project [invoice_id#3673, customer_id#3674, plan_id#3675, plan_tier#3676, amount_usd#3677, scd2_valid_from#3678, scd2_valid_to#3679, scd2_is_current#3680, billing_month#3681, account_name#3683, email_masked#3684, signup_date#3685, country#3686]\n                                                                                    :  +- Join LeftOuter, (customer_id#3674 = customer_id#3682)\n                                                                                    :     :- SubqueryAlias inv\n                                                                                    :     :  +- Relation [invoice_id#3673,customer_id#3674,plan_id#3675,plan_tier#3676,amount_usd#3677,scd2_valid_from#3678,scd2_valid_to#3679,scd2_is_current#3680,billing_month#3681] parquet\n                                                                                    :     +- Project [customer_id#3682, account_name#3683, email_masked#3684, signup_date#3685, country#3686]\n                                                                                    :        +- SubqueryAlias acct\n                                                                                    :           +- Relation [customer_id#3682,account_name#3683,email_masked#3684,signup_date#3685,country#3686,scd2_valid_from#3687,scd2_valid_to#3688,scd2_is_current#3689] parquet\n                                                                                    +- Project [plan_id#3690, monthly_price_usd#3692, is_active#3693]\n                                                                                       +- ResolvedHint (strategy=broadcast)\n                                                                                          +- SubqueryAlias plan\n                                                                                             +- Relation [plan_id#3690,plan_tier#3691,monthly_price_usd#3692,is_active#3693,scd2_valid_from#3694,scd2_valid_to#3695,scd2_is_current#3696] parquet\n\n== Optimized Logical Plan ==\nInMemoryRelation [customer_id#3309, plan_tier#3311, billing_month#3316, mrr#3712, prior_mrr#3607, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, churned_mrr#3746, net_mrr_change#3757], StorageLevel(disk, memory, deserialized, 1 replicas)\n   +- *(31) Project [customer_id#3309, plan_tier#3311, billing_month#3316, mrr#3712, prior_mrr#3607, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, churned_mrr#3746, cast((((new_mrr#3719 + expansion_mrr#3727) - contraction_mrr#3736) - churned_mrr#3746) as decimal(12,2)) AS net_mrr_change#3757]\n      +- *(31) Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, CASE WHEN (isnull(prior_mrr#3607) AND is_first_billing_month#3614) THEN mrr#3712 ELSE 0.00 END AS new_mrr#3719, CASE WHEN (isnotnull(prior_mrr#3607) AND (mrr#3712 > prior_mrr#3607)) THEN cast((mrr#3712 - prior_mrr#3607) as decimal(12,2)) ELSE 0.00 END AS expansion_mrr#3727, CASE WHEN ((isnotnull(prior_mrr#3607) AND (mrr#3712 > 0.00)) AND (mrr#3712 < prior_mrr#3607)) THEN cast((prior_mrr#3607 - mrr#3712) as decimal(12,2)) ELSE 0.00 END AS contraction_mrr#3736, CASE WHEN (isnotnull(prior_mrr#3607) AND (mrr#3712 = 0.00)) THEN prior_mrr#3607 ELSE 0.00 END AS churned_mrr#3746]\n         +- *(31) Project [customer_id#3309, billing_month#3316, plan_tier#3311, coalesce(mrr#3502, 0.00) AS mrr#3712, prior_mrr#3607, is_first_billing_month#3614]\n            +- *(31) SortMergeJoin [customer_id#3309, billing_month#3316], [customer_id#3626, billing_month#3633], LeftOuter\n               :- *(13) Sort [customer_id#3309 ASC NULLS FIRST, billing_month#3316 ASC NULLS FIRST], false, 0\n               :  +- Exchange hashpartitioning(customer_id#3309, billing_month#3316, 8), ENSURE_REQUIREMENTS, [plan_id=6460]\n               :     +- Union\n               :        :- *(4) HashAggregate(keys=[customer_id#3309, plan_tier#3311, billing_month#3316], functions=[sum(amount_usd#3312)], output=[customer_id#3309, plan_tier#3311, billing_month#3316, mrr#3502])\n               :        :  +- Exchange hashpartitioning(customer_id#3309, plan_tier#3311, billing_month#3316, 8), ENSURE_REQUIREMENTS, [plan_id=6412]\n               :        :     +- *(3) HashAggregate(keys=[customer_id#3309, plan_tier#3311, billing_month#3316], functions=[partial_sum(amount_usd#3312)], output=[customer_id#3309, plan_tier#3311, billing_month#3316, sum#3782, isEmpty#3783])\n               :        :        +- *(3) Project [customer_id#3309, plan_tier#3311, amount_usd#3312, billing_month#3316]\n               :        :           +- *(3) BroadcastHashJoin [plan_id#3310], [plan_id#3342], LeftOuter, BuildRight, false\n               :        :              :- *(3) Project [customer_id#3309, plan_id#3310, plan_tier#3311, amount_usd#3312, billing_month#3316]\n               :        :              :  +- *(3) BroadcastHashJoin [customer_id#3309], [customer_id#3326], LeftOuter, BuildRight, false\n               :        :              :     :- *(3) ColumnarToRow\n               :        :              :     :  +- FileScan parquet [customer_id#3309,plan_id#3310,plan_tier#3311,amount_usd#3312,billing_month#3316] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<customer_id:string,plan_id:string,plan_tier:string,amount_usd:decimal(12,2)>\n               :        :              :     +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=6397]\n               :        :              :        +- *(1) Filter isnotnull(customer_id#3326)\n               :        :              :           +- *(1) ColumnarToRow\n               :        :              :              +- FileScan parquet [customer_id#3326] Batched: true, DataFilters: [isnotnull(customer_id#3326)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [], PushedFilters: [IsNotNull(customer_id)], ReadSchema: struct<customer_id:string>\n               :        :              +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=6406]\n               :        :                 +- *(2) Filter isnotnull(plan_id#3342)\n               :        :                    +- *(2) ColumnarToRow\n               :        :                       +- FileScan parquet [plan_id#3342] Batched: true, DataFilters: [isnotnull(plan_id#3342)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [], PushedFilters: [IsNotNull(plan_id)], ReadSchema: struct<plan_id:string>\n               :        +- *(12) Project [customer_id#3568, plan_tier#3570, next_month#3520 AS billing_month#3526, 0.00 AS mrr#3562]\n               :           +- *(12) BroadcastHashJoin [customer_id#3568, next_month#3520], [customer_id#3533, billing_month#3540], LeftAnti, BuildRight, false\n               :              :- *(12) Project [customer_id#3568, plan_tier#3570, map(keys: [19358,19389,19417,19448,19478,19509,19539,19570,19601,19631,19662], values: [19389,19417,19448,19478,19509,19539,19570,19601,19631,19662,19692])[billing_month#3575] AS next_month#3520]\n               :              :  +- *(12) Filter (_rn#3510 = 1)\n               :              :     +- Window [row_number() windowspecdefinition(customer_id#3568, billing_month#3575, mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#3510], [customer_id#3568, billing_month#3575], [mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST]\n               :              :        +- WindowGroupLimit [customer_id#3568, billing_month#3575], [mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST], row_number(), 1, Final\n               :              :           +- *(9) Sort [customer_id#3568 ASC NULLS FIRST, billing_month#3575 ASC NULLS FIRST, mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST], false, 0\n               :              :              +- Exchange hashpartitioning(customer_id#3568, billing_month#3575, 8), ENSURE_REQUIREMENTS, [plan_id=6435]\n               :              :                 +- WindowGroupLimit [customer_id#3568, billing_month#3575], [mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST], row_number(), 1, Partial\n               :              :                    +- *(8) Sort [customer_id#3568 ASC NULLS FIRST, billing_month#3575 ASC NULLS FIRST, mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST], false, 0\n               :              :                       +- *(8) HashAggregate(keys=[customer_id#3568, plan_tier#3570, billing_month#3575], functions=[sum(amount_usd#3571)], output=[customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502])\n               :              :                          +- Exchange hashpartitioning(customer_id#3568, plan_tier#3570, billing_month#3575, 8), ENSURE_REQUIREMENTS, [plan_id=6429]\n               :              :                             +- *(7) HashAggregate(keys=[customer_id#3568, plan_tier#3570, billing_month#3575], functions=[partial_sum(amount_usd#3571)], output=[customer_id#3568, plan_tier#3570, billing_month#3575, sum#3786, isEmpty#3787])\n               :              :                                +- *(7) Project [customer_id#3568, plan_tier#3570, amount_usd#3571, billing_month#3575]\n               :              :                                   +- *(7) BroadcastHashJoin [plan_id#3569], [plan_id#3584], LeftOuter, BuildRight, false\n               :              :                                      :- *(7) Project [customer_id#3568, plan_id#3569, plan_tier#3570, amount_usd#3571, billing_month#3575]\n               :              :                                      :  +- *(7) BroadcastHashJoin [customer_id#3568], [customer_id#3576], LeftOuter, BuildRight, false\n               :              :                                      :     :- *(7) ColumnarToRow\n               :              :                                      :     :  +- FileScan parquet [customer_id#3568,plan_id#3569,plan_tier#3570,amount_usd#3571,billing_month#3575] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [isnotnull(billing_month#3575), isnotnull(map(keys: [19358,19389,19417,19448,19478,19509,19539,19..., PushedFilters: [], ReadSchema: struct<customer_id:string,plan_id:string,plan_tier:string,amount_usd:decimal(12,2)>\n               :              :                                      :     +- ReusedExchange [customer_id#3576], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5297]\n               :              :                                      +- ReusedExchange [plan_id#3584], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5305]\n               :              +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true], input[1, date, true]),false), [plan_id=6454]\n               :                 +- *(11) HashAggregate(keys=[customer_id#3533, billing_month#3540], functions=[], output=[customer_id#3533, billing_month#3540])\n               :                    +- Exchange hashpartitioning(customer_id#3533, billing_month#3540, 8), ENSURE_REQUIREMENTS, [plan_id=6450]\n               :                       +- *(10) HashAggregate(keys=[customer_id#3533, billing_month#3540], functions=[], output=[customer_id#3533, billing_month#3540])\n               :                          +- *(10) Filter isnotnull(customer_id#3533)\n               :                             +- *(10) ColumnarToRow\n               :                                +- FileScan parquet [customer_id#3533,billing_month#3540] Batched: true, DataFilters: [isnotnull(customer_id#3533)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [isnotnull(billing_month#3540)], PushedFilters: [IsNotNull(customer_id)], ReadSchema: struct<customer_id:string>\n               +- *(30) Sort [customer_id#3626 ASC NULLS FIRST, billing_month#3633 ASC NULLS FIRST], false, 0\n                  +- Exchange hashpartitioning(customer_id#3626, billing_month#3633, 8), ENSURE_REQUIREMENTS, [plan_id=6534]\n                     +- *(29) Project [customer_id#3626, billing_month#3633, _we0#3608 AS prior_mrr#3607, (_we0#3615 = 1) AS is_first_billing_month#3614]\n                        +- *(29) Filter isnotnull(billing_month#3633)\n                           +- Window [lag(_cust_mrr#3603, -1, null) windowspecdefinition(customer_id#3626, billing_month#3633 ASC NULLS FIRST, specifiedwindowframe(RowFrame, -1, -1)) AS _we0#3608, row_number() windowspecdefinition(customer_id#3626, billing_month#3633 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _we0#3615], [customer_id#3626], [billing_month#3633 ASC NULLS FIRST]\n                              +- *(28) Sort [customer_id#3626 ASC NULLS FIRST, billing_month#3633 ASC NULLS FIRST], false, 0\n                                 +- Exchange hashpartitioning(customer_id#3626, 8), ENSURE_REQUIREMENTS, [plan_id=6525]\n                                    +- *(27) HashAggregate(keys=[customer_id#3626, billing_month#3633], functions=[sum(mrr#3502)], output=[customer_id#3626, billing_month#3633, _cust_mrr#3603])\n                                       +- Exchange hashpartitioning(customer_id#3626, billing_month#3633, 8), ENSURE_REQUIREMENTS, [plan_id=6521]\n                                          +- *(26) HashAggregate(keys=[customer_id#3626, billing_month#3633], functions=[partial_sum(mrr#3502)], output=[customer_id#3626, billing_month#3633, sum#3790, isEmpty#3791])\n                                             +- Union\n                                                :- *(17) HashAggregate(keys=[customer_id#3626, plan_tier#3628, billing_month#3633], functions=[sum(amount_usd#3629)], output=[customer_id#3626, billing_month#3633, mrr#3502])\n                                                :  +- Exchange hashpartitioning(customer_id#3626, plan_tier#3628, billing_month#3633, 8), ENSURE_REQUIREMENTS, [plan_id=6479]\n                                                :     +- *(16) HashAggregate(keys=[customer_id#3626, plan_tier#3628, billing_month#3633], functions=[partial_sum(amount_usd#3629)], output=[customer_id#3626, plan_tier#3628, billing_month#3633, sum#3794, isEmpty#3795])\n                                                :        +- *(16) Project [customer_id#3626, plan_tier#3628, amount_usd#3629, billing_month#3633]\n                                                :           +- *(16) BroadcastHashJoin [plan_id#3627], [plan_id#3642], LeftOuter, BuildRight, false\n                                                :              :- *(16) Project [customer_id#3626, plan_id#3627, plan_tier#3628, amount_usd#3629, billing_month#3633]\n                                                :              :  +- *(16) BroadcastHashJoin [customer_id#3626], [customer_id#3634], LeftOuter, BuildRight, false\n                                                :              :     :- *(16) Filter isnotnull(customer_id#3626)\n                                                :              :     :  +- *(16) ColumnarToRow\n                                                :              :     :     +- FileScan parquet [customer_id#3626,plan_id#3627,plan_tier#3628,amount_usd#3629,billing_month#3633] Batched: true, DataFilters: [isnotnull(customer_id#3626)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [], PushedFilters: [IsNotNull(customer_id)], ReadSchema: struct<customer_id:string,plan_id:string,plan_tier:string,amount_usd:decimal(12,2)>\n                                                :              :     +- ReusedExchange [customer_id#3634], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5297]\n                                                :              +- ReusedExchange [plan_id#3642], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5305]\n                                                +- *(25) Project [customer_id#3650, next_month#3520 AS billing_month#3526, 0.00 AS mrr#3562]\n                                                   +- *(25) BroadcastHashJoin [customer_id#3650, next_month#3520], [customer_id#3674, billing_month#3681], LeftAnti, BuildRight, false\n                                                      :- *(25) Project [customer_id#3650, map(keys: [19358,19389,19417,19448,19478,19509,19539,19570,19601,19631,19662], values: [19389,19417,19448,19478,19509,19539,19570,19601,19631,19662,19692])[billing_month#3657] AS next_month#3520]\n                                                      :  +- *(25) Filter (_rn#3510 = 1)\n                                                      :     +- Window [row_number() windowspecdefinition(customer_id#3650, billing_month#3657, mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#3510], [customer_id#3650, billing_month#3657], [mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST]\n                                                      :        +- WindowGroupLimit [customer_id#3650, billing_month#3657], [mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST], row_number(), 1, Final\n                                                      :           +- *(22) Sort [customer_id#3650 ASC NULLS FIRST, billing_month#3657 ASC NULLS FIRST, mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST], false, 0\n                                                      :              +- Exchange hashpartitioning(customer_id#3650, billing_month#3657, 8), ENSURE_REQUIREMENTS, [plan_id=6503]\n                                                      :                 +- WindowGroupLimit [customer_id#3650, billing_month#3657], [mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST], row_number(), 1, Partial\n                                                      :                    +- *(21) Sort [customer_id#3650 ASC NULLS FIRST, billing_month#3657 ASC NULLS FIRST, mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST], false, 0\n                                                      :                       +- *(21) HashAggregate(keys=[customer_id#3650, plan_tier#3652, billing_month#3657], functions=[sum(amount_usd#3653)], output=[customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502])\n                                                      :                          +- Exchange hashpartitioning(customer_id#3650, plan_tier#3652, billing_month#3657, 8), ENSURE_REQUIREMENTS, [plan_id=6497]\n                                                      :                             +- *(20) HashAggregate(keys=[customer_id#3650, plan_tier#3652, billing_month#3657], functions=[partial_sum(amount_usd#3653)], output=[customer_id#3650, plan_tier#3652, billing_month#3657, sum#3798, isEmpty#3799])\n                                                      :                                +- *(20) Project [customer_id#3650, plan_tier#3652, amount_usd#3653, billing_month#3657]\n                                                      :                                   +- *(20) BroadcastHashJoin [plan_id#3651], [plan_id#3666], LeftOuter, BuildRight, false\n                                                      :                                      :- *(20) Project [customer_id#3650, plan_id#3651, plan_tier#3652, amount_usd#3653, billing_month#3657]\n                                                      :                                      :  +- *(20) BroadcastHashJoin [customer_id#3650], [customer_id#3658], LeftOuter, BuildRight, false\n                                                      :                                      :     :- *(20) Filter isnotnull(customer_id#3650)\n                                                      :                                      :     :  +- *(20) ColumnarToRow\n                                                      :                                      :     :     +- FileScan parquet [customer_id#3650,plan_id#3651,plan_tier#3652,amount_usd#3653,billing_month#3657] Batched: true, DataFilters: [isnotnull(customer_id#3650)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [isnotnull(billing_month#3657), isnotnull(map(keys: [19358,19389,19417,19448,19478,19509,19539,19..., PushedFilters: [IsNotNull(customer_id)], ReadSchema: struct<customer_id:string,plan_id:string,plan_tier:string,amount_usd:decimal(12,2)>\n                                                      :                                      :     +- ReusedExchange [customer_id#3658], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5297]\n                                                      :                                      +- ReusedExchange [plan_id#3666], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5305]\n                                                      +- ReusedExchange [customer_id#3674, billing_month#3681], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true], input[1, date, true]),false), [plan_id=5359]\n\n== Physical Plan ==\nInMemoryTableScan [customer_id#3309, plan_tier#3311, billing_month#3316, mrr#3712, prior_mrr#3607, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, churned_mrr#3746, net_mrr_change#3757]\n   +- InMemoryRelation [customer_id#3309, plan_tier#3311, billing_month#3316, mrr#3712, prior_mrr#3607, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, churned_mrr#3746, net_mrr_change#3757], StorageLevel(disk, memory, deserialized, 1 replicas)\n         +- *(31) Project [customer_id#3309, plan_tier#3311, billing_month#3316, mrr#3712, prior_mrr#3607, new_mrr#3719, expansion_mrr#3727, contraction_mrr#3736, churned_mrr#3746, cast((((new_mrr#3719 + expansion_mrr#3727) - contraction_mrr#3736) - churned_mrr#3746) as decimal(12,2)) AS net_mrr_change#3757]\n            +- *(31) Project [customer_id#3309, billing_month#3316, plan_tier#3311, mrr#3712, prior_mrr#3607, CASE WHEN (isnull(prior_mrr#3607) AND is_first_billing_month#3614) THEN mrr#3712 ELSE 0.00 END AS new_mrr#3719, CASE WHEN (isnotnull(prior_mrr#3607) AND (mrr#3712 > prior_mrr#3607)) THEN cast((mrr#3712 - prior_mrr#3607) as decimal(12,2)) ELSE 0.00 END AS expansion_mrr#3727, CASE WHEN ((isnotnull(prior_mrr#3607) AND (mrr#3712 > 0.00)) AND (mrr#3712 < prior_mrr#3607)) THEN cast((prior_mrr#3607 - mrr#3712) as decimal(12,2)) ELSE 0.00 END AS contraction_mrr#3736, CASE WHEN (isnotnull(prior_mrr#3607) AND (mrr#3712 = 0.00)) THEN prior_mrr#3607 ELSE 0.00 END AS churned_mrr#3746]\n               +- *(31) Project [customer_id#3309, billing_month#3316, plan_tier#3311, coalesce(mrr#3502, 0.00) AS mrr#3712, prior_mrr#3607, is_first_billing_month#3614]\n                  +- *(31) SortMergeJoin [customer_id#3309, billing_month#3316], [customer_id#3626, billing_month#3633], LeftOuter\n                     :- *(13) Sort [customer_id#3309 ASC NULLS FIRST, billing_month#3316 ASC NULLS FIRST], false, 0\n                     :  +- Exchange hashpartitioning(customer_id#3309, billing_month#3316, 8), ENSURE_REQUIREMENTS, [plan_id=6618]\n                     :     +- Union\n                     :        :- *(4) HashAggregate(keys=[customer_id#3309, plan_tier#3311, billing_month#3316], functions=[sum(amount_usd#3312)], output=[customer_id#3309, plan_tier#3311, billing_month#3316, mrr#3502])\n                     :        :  +- Exchange hashpartitioning(customer_id#3309, plan_tier#3311, billing_month#3316, 8), ENSURE_REQUIREMENTS, [plan_id=6570]\n                     :        :     +- *(3) HashAggregate(keys=[customer_id#3309, plan_tier#3311, billing_month#3316], functions=[partial_sum(amount_usd#3312)], output=[customer_id#3309, plan_tier#3311, billing_month#3316, sum#3782, isEmpty#3783])\n                     :        :        +- *(3) Project [customer_id#3309, plan_tier#3311, amount_usd#3312, billing_month#3316]\n                     :        :           +- *(3) BroadcastHashJoin [plan_id#3310], [plan_id#3342], LeftOuter, BuildRight, false\n                     :        :              :- *(3) Project [customer_id#3309, plan_id#3310, plan_tier#3311, amount_usd#3312, billing_month#3316]\n                     :        :              :  +- *(3) BroadcastHashJoin [customer_id#3309], [customer_id#3326], LeftOuter, BuildRight, false\n                     :        :              :     :- *(3) ColumnarToRow\n                     :        :              :     :  +- FileScan parquet [customer_id#3309,plan_id#3310,plan_tier#3311,amount_usd#3312,billing_month#3316] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<customer_id:string,plan_id:string,plan_tier:string,amount_usd:decimal(12,2)>\n                     :        :              :     +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=6555]\n                     :        :              :        +- *(1) Filter isnotnull(customer_id#3326)\n                     :        :              :           +- *(1) ColumnarToRow\n                     :        :              :              +- FileScan parquet [customer_id#3326] Batched: true, DataFilters: [isnotnull(customer_id#3326)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [], PushedFilters: [IsNotNull(customer_id)], ReadSchema: struct<customer_id:string>\n                     :        :              +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=6564]\n                     :        :                 +- *(2) Filter isnotnull(plan_id#3342)\n                     :        :                    +- *(2) ColumnarToRow\n                     :        :                       +- FileScan parquet [plan_id#3342] Batched: true, DataFilters: [isnotnull(plan_id#3342)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [], PushedFilters: [IsNotNull(plan_id)], ReadSchema: struct<plan_id:string>\n                     :        +- *(12) Project [customer_id#3568, plan_tier#3570, next_month#3520 AS billing_month#3526, 0.00 AS mrr#3562]\n                     :           +- *(12) BroadcastHashJoin [customer_id#3568, next_month#3520], [customer_id#3533, billing_month#3540], LeftAnti, BuildRight, false\n                     :              :- *(12) Project [customer_id#3568, plan_tier#3570, map(keys: [19358,19389,19417,19448,19478,19509,19539,19570,19601,19631,19662], values: [19389,19417,19448,19478,19509,19539,19570,19601,19631,19662,19692])[billing_month#3575] AS next_month#3520]\n                     :              :  +- *(12) Filter (_rn#3510 = 1)\n                     :              :     +- Window [row_number() windowspecdefinition(customer_id#3568, billing_month#3575, mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#3510], [customer_id#3568, billing_month#3575], [mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST]\n                     :              :        +- WindowGroupLimit [customer_id#3568, billing_month#3575], [mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST], row_number(), 1, Final\n                     :              :           +- *(9) Sort [customer_id#3568 ASC NULLS FIRST, billing_month#3575 ASC NULLS FIRST, mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST], false, 0\n                     :              :              +- Exchange hashpartitioning(customer_id#3568, billing_month#3575, 8), ENSURE_REQUIREMENTS, [plan_id=6593]\n                     :              :                 +- WindowGroupLimit [customer_id#3568, billing_month#3575], [mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST], row_number(), 1, Partial\n                     :              :                    +- *(8) Sort [customer_id#3568 ASC NULLS FIRST, billing_month#3575 ASC NULLS FIRST, mrr#3502 DESC NULLS LAST, plan_tier#3570 ASC NULLS FIRST], false, 0\n                     :              :                       +- *(8) HashAggregate(keys=[customer_id#3568, plan_tier#3570, billing_month#3575], functions=[sum(amount_usd#3571)], output=[customer_id#3568, plan_tier#3570, billing_month#3575, mrr#3502])\n                     :              :                          +- Exchange hashpartitioning(customer_id#3568, plan_tier#3570, billing_month#3575, 8), ENSURE_REQUIREMENTS, [plan_id=6587]\n                     :              :                             +- *(7) HashAggregate(keys=[customer_id#3568, plan_tier#3570, billing_month#3575], functions=[partial_sum(amount_usd#3571)], output=[customer_id#3568, plan_tier#3570, billing_month#3575, sum#3786, isEmpty#3787])\n                     :              :                                +- *(7) Project [customer_id#3568, plan_tier#3570, amount_usd#3571, billing_month#3575]\n                     :              :                                   +- *(7) BroadcastHashJoin [plan_id#3569], [plan_id#3584], LeftOuter, BuildRight, false\n                     :              :                                      :- *(7) Project [customer_id#3568, plan_id#3569, plan_tier#3570, amount_usd#3571, billing_month#3575]\n                     :              :                                      :  +- *(7) BroadcastHashJoin [customer_id#3568], [customer_id#3576], LeftOuter, BuildRight, false\n                     :              :                                      :     :- *(7) ColumnarToRow\n                     :              :                                      :     :  +- FileScan parquet [customer_id#3568,plan_id#3569,plan_tier#3570,amount_usd#3571,billing_month#3575] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [isnotnull(billing_month#3575), isnotnull(map(keys: [19358,19389,19417,19448,19478,19509,19539,19..., PushedFilters: [], ReadSchema: struct<customer_id:string,plan_id:string,plan_tier:string,amount_usd:decimal(12,2)>\n                     :              :                                      :     +- ReusedExchange [customer_id#3576], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5297]\n                     :              :                                      +- ReusedExchange [plan_id#3584], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5305]\n                     :              +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true], input[1, date, true]),false), [plan_id=6612]\n                     :                 +- *(11) HashAggregate(keys=[customer_id#3533, billing_month#3540], functions=[], output=[customer_id#3533, billing_month#3540])\n                     :                    +- Exchange hashpartitioning(customer_id#3533, billing_month#3540, 8), ENSURE_REQUIREMENTS, [plan_id=6608]\n                     :                       +- *(10) HashAggregate(keys=[customer_id#3533, billing_month#3540], functions=[], output=[customer_id#3533, billing_month#3540])\n                     :                          +- *(10) Filter isnotnull(customer_id#3533)\n                     :                             +- *(10) ColumnarToRow\n                     :                                +- FileScan parquet [customer_id#3533,billing_month#3540] Batched: true, DataFilters: [isnotnull(customer_id#3533)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [isnotnull(billing_month#3540)], PushedFilters: [IsNotNull(customer_id)], ReadSchema: struct<customer_id:string>\n                     +- *(30) Sort [customer_id#3626 ASC NULLS FIRST, billing_month#3633 ASC NULLS FIRST], false, 0\n                        +- Exchange hashpartitioning(customer_id#3626, billing_month#3633, 8), ENSURE_REQUIREMENTS, [plan_id=6692]\n                           +- *(29) Project [customer_id#3626, billing_month#3633, _we0#3608 AS prior_mrr#3607, (_we0#3615 = 1) AS is_first_billing_month#3614]\n                              +- *(29) Filter isnotnull(billing_month#3633)\n                                 +- Window [lag(_cust_mrr#3603, -1, null) windowspecdefinition(customer_id#3626, billing_month#3633 ASC NULLS FIRST, specifiedwindowframe(RowFrame, -1, -1)) AS _we0#3608, row_number() windowspecdefinition(customer_id#3626, billing_month#3633 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _we0#3615], [customer_id#3626], [billing_month#3633 ASC NULLS FIRST]\n                                    +- *(28) Sort [customer_id#3626 ASC NULLS FIRST, billing_month#3633 ASC NULLS FIRST], false, 0\n                                       +- Exchange hashpartitioning(customer_id#3626, 8), ENSURE_REQUIREMENTS, [plan_id=6683]\n                                          +- *(27) HashAggregate(keys=[customer_id#3626, billing_month#3633], functions=[sum(mrr#3502)], output=[customer_id#3626, billing_month#3633, _cust_mrr#3603])\n                                             +- Exchange hashpartitioning(customer_id#3626, billing_month#3633, 8), ENSURE_REQUIREMENTS, [plan_id=6679]\n                                                +- *(26) HashAggregate(keys=[customer_id#3626, billing_month#3633], functions=[partial_sum(mrr#3502)], output=[customer_id#3626, billing_month#3633, sum#3790, isEmpty#3791])\n                                                   +- Union\n                                                      :- *(17) HashAggregate(keys=[customer_id#3626, plan_tier#3628, billing_month#3633], functions=[sum(amount_usd#3629)], output=[customer_id#3626, billing_month#3633, mrr#3502])\n                                                      :  +- Exchange hashpartitioning(customer_id#3626, plan_tier#3628, billing_month#3633, 8), ENSURE_REQUIREMENTS, [plan_id=6637]\n                                                      :     +- *(16) HashAggregate(keys=[customer_id#3626, plan_tier#3628, billing_month#3633], functions=[partial_sum(amount_usd#3629)], output=[customer_id#3626, plan_tier#3628, billing_month#3633, sum#3794, isEmpty#3795])\n                                                      :        +- *(16) Project [customer_id#3626, plan_tier#3628, amount_usd#3629, billing_month#3633]\n                                                      :           +- *(16) BroadcastHashJoin [plan_id#3627], [plan_id#3642], LeftOuter, BuildRight, false\n                                                      :              :- *(16) Project [customer_id#3626, plan_id#3627, plan_tier#3628, amount_usd#3629, billing_month#3633]\n                                                      :              :  +- *(16) BroadcastHashJoin [customer_id#3626], [customer_id#3634], LeftOuter, BuildRight, false\n                                                      :              :     :- *(16) Filter isnotnull(customer_id#3626)\n                                                      :              :     :  +- *(16) ColumnarToRow\n                                                      :              :     :     +- FileScan parquet [customer_id#3626,plan_id#3627,plan_tier#3628,amount_usd#3629,billing_month#3633] Batched: true, DataFilters: [isnotnull(customer_id#3626)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [], PushedFilters: [IsNotNull(customer_id)], ReadSchema: struct<customer_id:string,plan_id:string,plan_tier:string,amount_usd:decimal(12,2)>\n                                                      :              :     +- ReusedExchange [customer_id#3634], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5297]\n                                                      :              +- ReusedExchange [plan_id#3642], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5305]\n                                                      +- *(25) Project [customer_id#3650, next_month#3520 AS billing_month#3526, 0.00 AS mrr#3562]\n                                                         +- *(25) BroadcastHashJoin [customer_id#3650, next_month#3520], [customer_id#3674, billing_month#3681], LeftAnti, BuildRight, false\n                                                            :- *(25) Project [customer_id#3650, map(keys: [19358,19389,19417,19448,19478,19509,19539,19570,19601,19631,19662], values: [19389,19417,19448,19478,19509,19539,19570,19601,19631,19662,19692])[billing_month#3657] AS next_month#3520]\n                                                            :  +- *(25) Filter (_rn#3510 = 1)\n                                                            :     +- Window [row_number() windowspecdefinition(customer_id#3650, billing_month#3657, mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS _rn#3510], [customer_id#3650, billing_month#3657], [mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST]\n                                                            :        +- WindowGroupLimit [customer_id#3650, billing_month#3657], [mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST], row_number(), 1, Final\n                                                            :           +- *(22) Sort [customer_id#3650 ASC NULLS FIRST, billing_month#3657 ASC NULLS FIRST, mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST], false, 0\n                                                            :              +- Exchange hashpartitioning(customer_id#3650, billing_month#3657, 8), ENSURE_REQUIREMENTS, [plan_id=6661]\n                                                            :                 +- WindowGroupLimit [customer_id#3650, billing_month#3657], [mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST], row_number(), 1, Partial\n                                                            :                    +- *(21) Sort [customer_id#3650 ASC NULLS FIRST, billing_month#3657 ASC NULLS FIRST, mrr#3502 DESC NULLS LAST, plan_tier#3652 ASC NULLS FIRST], false, 0\n                                                            :                       +- *(21) HashAggregate(keys=[customer_id#3650, plan_tier#3652, billing_month#3657], functions=[sum(amount_usd#3653)], output=[customer_id#3650, plan_tier#3652, billing_month#3657, mrr#3502])\n                                                            :                          +- Exchange hashpartitioning(customer_id#3650, plan_tier#3652, billing_month#3657, 8), ENSURE_REQUIREMENTS, [plan_id=6655]\n                                                            :                             +- *(20) HashAggregate(keys=[customer_id#3650, plan_tier#3652, billing_month#3657], functions=[partial_sum(amount_usd#3653)], output=[customer_id#3650, plan_tier#3652, billing_month#3657, sum#3798, isEmpty#3799])\n                                                            :                                +- *(20) Project [customer_id#3650, plan_tier#3652, amount_usd#3653, billing_month#3657]\n                                                            :                                   +- *(20) BroadcastHashJoin [plan_id#3651], [plan_id#3666], LeftOuter, BuildRight, false\n                                                            :                                      :- *(20) Project [customer_id#3650, plan_id#3651, plan_tier#3652, amount_usd#3653, billing_month#3657]\n                                                            :                                      :  +- *(20) BroadcastHashJoin [customer_id#3650], [customer_id#3658], LeftOuter, BuildRight, false\n                                                            :                                      :     :- *(20) Filter isnotnull(customer_id#3650)\n                                                            :                                      :     :  +- *(20) ColumnarToRow\n                                                            :                                      :     :     +- FileScan parquet [customer_id#3650,plan_id#3651,plan_tier#3652,amount_usd#3653,billing_month#3657] Batched: true, DataFilters: [isnotnull(customer_id#3650)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/Chinmaya/Stack_AI_Rewire_Assignment_3/starter-code/data/silve..., PartitionFilters: [isnotnull(billing_month#3657), isnotnull(map(keys: [19358,19389,19417,19448,19478,19509,19539,19..., PushedFilters: [IsNotNull(customer_id)], ReadSchema: struct<customer_id:string,plan_id:string,plan_tier:string,amount_usd:decimal(12,2)>\n                                                            :                                      :     +- ReusedExchange [customer_id#3658], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5297]\n                                                            :                                      +- ReusedExchange [plan_id#3666], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=5305]\n                                                            +- ReusedExchange [customer_id#3674, billing_month#3681], BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true], input[1, date, true]),false), [plan_id=5359]\n"
+}

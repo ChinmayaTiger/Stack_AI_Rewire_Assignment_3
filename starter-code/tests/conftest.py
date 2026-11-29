@@ -1,8 +1,9 @@
-"""Shared fixtures. TODO: spark session fixture (scope='session'), gold DataFrame, silver tables, metrics spec."""
 import pytest
+from src.spark_session import get_spark
 
 
 @pytest.fixture(scope="session")
 def spark():
-    # TODO: from src.spark_session import get_spark; yield; stop
-    pytest.skip("TODO: implement spark fixture")
+    s = get_spark("pytest-gold-layer")
+    yield s
+    s.stop()

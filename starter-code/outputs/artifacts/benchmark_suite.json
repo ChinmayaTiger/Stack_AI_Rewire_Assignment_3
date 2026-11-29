@@ -1,0 +1,87 @@
+{
+  "ingestion": [
+    {
+      "table": "billing_accounts",
+      "rows_out": 120,
+      "seconds": 9.62,
+      "rows_per_sec": 12.47
+    },
+    {
+      "table": "plan_catalog",
+      "rows_out": 4,
+      "seconds": 0.67,
+      "rows_per_sec": 6.01
+    },
+    {
+      "table": "invoices",
+      "rows_out": 474,
+      "seconds": 1.59,
+      "rows_per_sec": 298.25
+    },
+    {
+      "table": "invoices_growth_g2",
+      "rows_out": 42570,
+      "seconds": 3.05,
+      "rows_per_sec": 13963.44
+    },
+    {
+      "table": "invoices_skew_g3",
+      "rows_out": 3458,
+      "seconds": 0.51,
+      "rows_per_sec": 6742.1
+    }
+  ],
+  "g1_baseline": {
+    "invoices_in": 474,
+    "gold_rows_out": 480,
+    "wall_clock_sec": 15.4286,
+    "peak_memory_mb": 63.87,
+    "skew_flagged": false
+  },
+  "g2_growth": {
+    "invoices_in": 42570,
+    "gold_rows_out": 4853,
+    "wall_clock_sec": 24.9162,
+    "peak_memory_mb": 67.07
+  },
+  "g3_before": {
+    "invoices_in": 3458,
+    "gold_rows_out": 479,
+    "wall_clock_sec": 9.1359,
+    "peak_memory_mb": 66.45,
+    "skew_flagged": true
+  },
+  "g3_after": {
+    "invoices_in": 3458,
+    "gold_rows_out": 479,
+    "wall_clock_sec": 5.6675,
+    "peak_memory_mb": 66.47,
+    "skew_flagged": false
+  },
+  "g3_comparison": {
+    "before_wall_clock_sec": 9.1359,
+    "after_wall_clock_sec": 5.6675,
+    "wall_clock_delta_sec": -3.4684,
+    "wall_clock_pct_change": -37.96,
+    "before_peak_memory_mb": 66.45,
+    "after_peak_memory_mb": 66.47,
+    "before_shuffle_read_bytes": 144365,
+    "after_shuffle_read_bytes": 93567,
+    "before_shuffle_write_bytes": 143657,
+    "after_shuffle_write_bytes": 59103,
+    "before_spill_bytes": 0,
+    "after_spill_bytes": 0,
+    "improved": true
+  },
+  "scaling_ceiling": {
+    "hardware_budget": "8 GB RAM (5g spark.driver.memory), 4 CPU cores (local[4])",
+    "observed_g2_rows": 42570,
+    "observed_g2_peak_memory_mb": 67.07,
+    "estimated_spill_ceiling_rows": 1949829,
+    "scaling_recommendations": [
+      "Switch from full-history recompute to incremental billing_month partition processing (only recompute month T and T-1 for LAG/churn).",
+      "Increase spark.sql.shuffle.partitions proportionally (~128 MB per partition) and re-enable AQE for dynamic partition coalescing.",
+      "Beyond ~2.5M-5M invoice rows, move from local[4] to a multi-node Spark cluster with dedicated executor memory."
+    ]
+  }
+}

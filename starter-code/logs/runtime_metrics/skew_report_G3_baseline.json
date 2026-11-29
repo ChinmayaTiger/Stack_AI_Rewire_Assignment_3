@@ -1,0 +1,16 @@
+{
+  "scenario": "G3",
+  "label": "baseline",
+  "flagged": true,
+  "finding_count": 1,
+  "findings": [
+    {
+      "type": "partition_row_skew",
+      "stage_id": "input_key_distribution",
+      "median_rows": 12.0,
+      "max_rows": 3000,
+      "skew_ratio": 250.0,
+      "threshold_multiple": 3.0
+    }
+  ]
+}

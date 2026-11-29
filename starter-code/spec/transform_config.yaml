@@ -1,0 +1,64 @@
+version: 1
+mart_name: gold_revenue_mart
+output_path: data/gold/revenue_mart
+partition_by: [billing_month]
+grain: [customer_id, plan_tier, billing_month]
+
+sources:
+  invoices:
+    path: data/silver/invoices.parquet
+    format: parquet
+    alias: inv
+  billing_accounts:
+    path: data/silver/billing_accounts.parquet
+    format: parquet
+    alias: acct
+  plan_catalog:
+    path: data/silver/plan_catalog.parquet
+    format: parquet
+    alias: plan
+
+joins:
+  - name: enrich_account
+    left: inv
+    right: acct
+    type: left
+    on: ["inv.customer_id == acct.customer_id"]
+    filter_right: "scd2_is_current == True"
+    broadcast: false
+  - name: enrich_plan
+    left: inv
+    right: plan
+    type: left
+    on: ["inv.plan_id == plan.plan_id"]
+    filter_right: "scd2_is_current == True"
+    broadcast: true
+
+pre_aggregation:
+  group_by: [customer_id, plan_tier, billing_month]
+  aggregations:
+    mrr: "CAST(SUM(amount_usd) AS DECIMAL(12,2))"
+
+scaffold:
+  enabled: true
+  partition_key: customer_id
+  time_key: billing_month
+  description: "Ensure churned customers with prior_mrr > 0 and no current-month invoice surface with mrr = 0.00"
+
+transformations:
+  - name: mrr
+    expression: "CAST(COALESCE(mrr, 0.00) AS DECIMAL(12,2))"
+  - name: prior_mrr
+    expression: "CAST(LAG(mrr, 1) OVER (PARTITION BY customer_id ORDER BY billing_month) AS DECIMAL(12,2))"
+  - name: is_first_billing_month
+    expression: "ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY billing_month) == 1"
+  - name: new_mrr
+    expression: "CAST(CASE WHEN prior_mrr IS NULL AND is_first_billing_month THEN mrr ELSE 0.00 END AS DECIMAL(12,2))"
+  - name: expansion_mrr
+    expression: "CAST(CASE WHEN prior_mrr IS NOT NULL AND mrr > prior_mrr THEN mrr - prior_mrr ELSE 0.00 END AS DECIMAL(12,2))"
+  - name: contraction_mrr
+    expression: "CAST(CASE WHEN prior_mrr IS NOT NULL AND mrr > 0 AND mrr < prior_mrr THEN prior_mrr - mrr ELSE 0.00 END AS DECIMAL(12,2))"
+  - name: churned_mrr
+    expression: "CAST(CASE WHEN prior_mrr IS NOT NULL AND (mrr IS NULL OR mrr = 0) THEN prior_mrr ELSE 0.00 END AS DECIMAL(12,2))"
+  - name: net_mrr_change
+    expression: "CAST(new_mrr + expansion_mrr - contraction_mrr - churned_mrr AS DECIMAL(12,2))"

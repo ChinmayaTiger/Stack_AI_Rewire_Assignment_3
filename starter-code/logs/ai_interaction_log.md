@@ -1,14 +1,11 @@
 # AI Interaction Log
 
-Keep this updated as you work. One entry per meaningful AI interaction.
-
 | # | Task | Skill used | Prompt summary | AI output | Accepted / Modified / Rejected | Why (evidence) |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | TODO | TODO | TODO | TODO | TODO | TODO |
-
-## Required entries
-- [ ] Task 1: spark_conventions modification (gap found + change made)
-- [ ] Task 3: metrics.yaml - two formulas manually re-derived and corrected
-- [ ] Task 4: generated-code review vs config (join types, grain, formulas)
-- [ ] Task 7: at least one recommendation validated (not trusted) against its cited metric
-- [ ] Task 8: approve/reject record for each recommendation
+| 1 | Task 1 | `spark_conventions/SKILL.md` | Review spark conventions for 8 GB RAM / 4-core single-machine budget | Added explicit `local[4]`, `spark.driver.memory=5g`, `KryoSerializer`, `shuffle.partitions=8`, and documented `AQE=false` | Modified | Prevents cluster-default 200 shuffle partitions and keeps skew signal visible for Task 6 |
+| 2 | Task 2 | `transform_config_design/SKILL.md` | Author declarative Gold config skill and `transform_config.yaml` with broadcast hint | Created skill and YAML config; verified generator picks up config-only `partition_by` change | Accepted | Verified in `outputs/artifacts/config_regeneration_proof.txt` with zero manual edits |
+| 3 | Task 3 | `metric_definition_style/SKILL.md` | Draft `metrics.yaml` from Silver schema and hand-verify formulas | AI drafted initial formulas; manually corrected `new_mrr` (`is_first_billing_month`) and `churned_mrr` (anti-join scaffold) | Modified | Prevents win-back customers from double-counting as new and surfaces zero-invoice churn rows |
+| 4 | Task 4 | `transform_config_design/SKILL.md` | Generate PySpark pipeline from YAML specs and review line-by-line | Generated `src/generated/gold_revenue_mart.py`; verified `how="left"` joins and `F.broadcast(plan_df)` | Accepted | Verified via `generator.verify_generated_matches_config()` and G1 grain uniqueness test |
+| 5 | Task 7 | `optimization_agent/SKILL.md` | Diagnose G3 skew report and rank candidate optimizations | Proposed OPT-1 (4-bucket salting), OPT-2 (4-partition alignment), OPT-3 (increase driver memory to 6g for spill) | Modified (Rejected OPT-3) | Validated OPT-3 against telemetry: `total_disk_spilled_bytes=0` and 6g violates 5g hardware cap |
+| 6 | Task 8 | `optimization_agent/SKILL.md` | Apply only human-approved optimizations (OPT-1, OPT-2) and benchmark G3 | Executed G3 before vs after benchmark and recorded approval decisions | Accepted | Saved in `outputs/artifacts/approval_record.md` and `outputs/artifacts/g3_before_after.md` |
+| 7 | Task 10/11 | `nl_query_agent/SKILL.md` | Build governed NL query tool-use loop over Gold Parquet | Enforced `get_metric_spec` first, `validate_grain`, read-only SQL check, and `minimum_group_size=5` in code | Accepted | Verified G4 single-customer query and `DELETE` attempt blocked and logged in `logs/query_monitoring_log.md` |
